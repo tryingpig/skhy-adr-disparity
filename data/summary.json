@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T13:09:47+09:00",
-  "as_of_date": "2026-11-28",
+  "updated_at": "2026-12-01T18:00:38+09:00",
+  "as_of_date": "2026-12-01",
   "zones": {
     "premium_hi": 3.0,
     "premium": 1.0,
@@ -20,22 +20,22 @@
       "ccy_decimals": 0,
       "market": "KOSPI",
       "note": "1 ADS = 보통주 1/10주 (SEC Form 424B4)",
-      "as_of_date": "2026-11-28",
+      "as_of_date": "2026-12-01",
       "current": {
-        "stock_local": 1110000.0,
-        "adr_usd": 119.5,
-        "fx": 1333.9,
-        "adr_local": 1594010.5292,
-        "adr_fair_usd": 83.2146,
-        "gap_pct": 43.6046,
+        "stock_local": 1260000.0,
+        "adr_usd": 127.46,
+        "fx": 1325.6801,
+        "adr_local": 1689711.7843,
+        "adr_fair_usd": 95.0456,
+        "gap_pct": 34.1041,
         "zone": "premium_hi"
       },
       "stats": {
         "window": 60,
-        "mean": 44.846,
-        "std": 6.354,
-        "zscore": -0.2,
-        "percentile": 43.3,
+        "mean": 44.612,
+        "std": 6.559,
+        "zscore": -1.6,
+        "percentile": 6.7,
         "min": 26.613,
         "max": 64.318
       }
@@ -52,22 +52,22 @@
       "ccy_decimals": 1,
       "market": "TWSE",
       "note": "1 ADR = 보통주 5주",
-      "as_of_date": "2026-11-27",
+      "as_of_date": "2026-12-01",
       "current": {
-        "stock_local": 2180.0,
-        "adr_usd": 353.34,
-        "fx": 32.9179,
-        "adr_local": 2326.2421,
-        "adr_fair_usd": 331.1268,
-        "gap_pct": 6.7084,
+        "stock_local": 2280.0,
+        "adr_usd": 365.37,
+        "fx": 32.91,
+        "adr_local": 2404.8653,
+        "adr_fair_usd": 346.3993,
+        "gap_pct": 5.4765,
         "zone": "premium_hi"
       },
       "stats": {
         "window": 60,
-        "mean": 13.032,
-        "std": 3.819,
-        "zscore": -1.66,
-        "percentile": 10.0,
+        "mean": 12.847,
+        "std": 4.031,
+        "zscore": -1.83,
+        "percentile": 8.3,
         "min": 2.876,
         "max": 20.604
       }
