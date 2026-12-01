@@ -10,7 +10,7 @@
   "ccy_decimals": 1,
   "market": "TWSE",
   "note": "1 ADR = 보통주 5주",
-  "updated_at": "2026-12-01T18:00:38+09:00",
+  "updated_at": "2026-12-01T20:08:05+09:00",
   "as_of_date": "2026-12-01",
   "zones": {
     "premium_hi": 3.0,
@@ -21,17 +21,17 @@
   "current": {
     "stock_local": 2280.0,
     "adr_usd": 365.37,
-    "fx": 32.91,
-    "adr_local": 2404.8653,
-    "adr_fair_usd": 346.3993,
-    "gap_pct": 5.4765,
+    "fx": 32.9,
+    "adr_local": 2404.1347,
+    "adr_fair_usd": 346.5045,
+    "gap_pct": 5.4445,
     "zone": "premium_hi"
   },
   "stats": {
     "window": 60,
-    "mean": 12.847,
-    "std": 4.031,
-    "zscore": -1.83,
+    "mean": 12.846,
+    "std": 4.032,
+    "zscore": -1.84,
     "percentile": 8.3,
     "min": 2.876,
     "max": 20.604
@@ -40,10 +40,10 @@
     {
       "date": "2025-12-01",
       "stock_local": 1392.9182,
-      "adr_usd": 284.6671,
+      "adr_usd": 284.6672,
       "fx": 31.3769,
-      "adr_local": 1786.3945,
-      "gap_pct": 28.2483
+      "adr_local": 1786.3947,
+      "gap_pct": 28.2484
     },
     {
       "date": "2025-12-02",
@@ -55,7 +55,7 @@
     },
     {
       "date": "2025-12-03",
-      "stock_local": 1432.4338,
+      "stock_local": 1432.4337,
       "adr_usd": 292.3558,
       "fx": 31.402,
       "adr_local": 1836.1114,
@@ -63,7 +63,7 @@
     },
     {
       "date": "2025-12-04",
-      "stock_local": 1427.4944,
+      "stock_local": 1427.4943,
       "adr_usd": 289.8622,
       "fx": 31.3147,
       "adr_local": 1815.3894,
@@ -71,7 +71,7 @@
     },
     {
       "date": "2025-12-05",
-      "stock_local": 1442.3126,
+      "stock_local": 1442.3125,
       "adr_usd": 291.6335,
       "fx": 31.365,
       "adr_local": 1829.4166,
@@ -82,7 +82,7 @@
       "stock_local": 1476.8885,
       "adr_usd": 298.7086,
       "fx": 31.274,
-      "adr_local": 1868.3625,
+      "adr_local": 1868.3623,
       "gap_pct": 26.5067
     },
     {
@@ -95,11 +95,11 @@
     },
     {
       "date": "2025-12-10",
-      "stock_local": 1486.7673,
+      "stock_local": 1486.7675,
       "adr_usd": 306.892,
       "fx": 31.151,
-      "adr_local": 1911.9985,
-      "gap_pct": 28.6011
+      "adr_local": 1911.9983,
+      "gap_pct": 28.601
     },
     {
       "date": "2025-12-11",
@@ -2113,9 +2113,9 @@
       "date": "2026-12-01",
       "stock_local": 2280.0,
       "adr_usd": 365.37,
-      "fx": 32.91,
-      "adr_local": 2404.8653,
-      "gap_pct": 5.4765
+      "fx": 32.9,
+      "adr_local": 2404.1347,
+      "gap_pct": 5.4445
     }
   ]
 }
