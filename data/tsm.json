@@ -10,8 +10,8 @@
   "ccy_decimals": 1,
   "market": "TWSE",
   "note": "1 ADR = 보통주 5주",
-  "updated_at": "2026-12-04T06:44:51+09:00",
-  "as_of_date": "2026-12-03",
+  "updated_at": "2026-12-04T20:13:02+09:00",
+  "as_of_date": "2026-12-04",
   "zones": {
     "premium_hi": 3.0,
     "premium": 1.0,
@@ -19,20 +19,20 @@
     "discount_hi": -3.0
   },
   "current": {
-    "stock_local": 2315.0,
+    "stock_local": 2260.0,
     "adr_usd": 376.05,
-    "fx": 32.91,
-    "adr_local": 2475.161,
-    "adr_fair_usd": 351.7168,
-    "gap_pct": 6.9184,
+    "fx": 33.027,
+    "adr_local": 2483.9606,
+    "adr_fair_usd": 342.1443,
+    "gap_pct": 9.9098,
     "zone": "premium_hi"
   },
   "stats": {
     "window": 60,
-    "mean": 12.761,
-    "std": 4.106,
-    "zscore": -1.42,
-    "percentile": 15.0,
+    "mean": 12.7,
+    "std": 4.116,
+    "zscore": -0.68,
+    "percentile": 21.7,
     "min": 2.876,
     "max": 20.604
   },
@@ -42,8 +42,8 @@
       "stock_local": 1427.4943,
       "adr_usd": 289.8622,
       "fx": 31.3147,
-      "adr_local": 1815.3894,
-      "gap_pct": 27.1731
+      "adr_local": 1815.3896,
+      "gap_pct": 27.1732
     },
     {
       "date": "2025-12-05",
@@ -56,9 +56,9 @@
     {
       "date": "2025-12-08",
       "stock_local": 1476.8883,
-      "adr_usd": 298.7085,
+      "adr_usd": 298.7086,
       "fx": 31.274,
-      "adr_local": 1868.3621,
+      "adr_local": 1868.3623,
       "gap_pct": 26.5067
     },
     {
@@ -74,8 +74,8 @@
       "stock_local": 1486.7673,
       "adr_usd": 306.892,
       "fx": 31.151,
-      "adr_local": 1911.9985,
-      "gap_pct": 28.6011
+      "adr_local": 1911.9983,
+      "gap_pct": 28.601
     },
     {
       "date": "2025-12-11",
@@ -2105,9 +2105,17 @@
       "date": "2026-12-03",
       "stock_local": 2315.0,
       "adr_usd": 376.05,
-      "fx": 32.91,
-      "adr_local": 2475.161,
-      "gap_pct": 6.9184
+      "fx": 32.9627,
+      "adr_local": 2479.1246,
+      "gap_pct": 7.0896
+    },
+    {
+      "date": "2026-12-04",
+      "stock_local": 2260.0,
+      "adr_usd": 376.05,
+      "fx": 33.027,
+      "adr_local": 2483.9606,
+      "gap_pct": 9.9098
     }
   ]
 }
