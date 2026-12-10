@@ -10,7 +10,7 @@
   "ccy_decimals": 0,
   "market": "KOSPI",
   "note": "1 ADS = 보통주 1/10주 (SEC Form 424B4)",
-  "updated_at": "2026-12-10T18:40:24+09:00",
+  "updated_at": "2026-12-10T19:42:31+09:00",
   "as_of_date": "2026-12-10",
   "zones": {
     "premium_hi": 3.0,
@@ -21,17 +21,17 @@
   "current": {
     "stock_local": 1268000.0,
     "adr_usd": 133.79,
-    "fx": 1321.27,
-    "adr_local": 1767727.0704,
-    "adr_fair_usd": 95.9683,
-    "gap_pct": 39.4107,
+    "fx": 1320.97,
+    "adr_local": 1767325.6351,
+    "adr_fair_usd": 95.9901,
+    "gap_pct": 39.379,
     "zone": "premium_hi"
   },
   "stats": {
     "window": 60,
     "mean": 44.106,
     "std": 6.888,
-    "zscore": -0.68,
+    "zscore": -0.69,
     "percentile": 26.7,
     "min": 26.613,
     "max": 64.318
@@ -913,9 +913,9 @@
       "date": "2026-12-10",
       "stock_local": 1268000.0,
       "adr_usd": 133.79,
-      "fx": 1321.27,
-      "adr_local": 1767727.0704,
-      "gap_pct": 39.4107
+      "fx": 1320.97,
+      "adr_local": 1767325.6351,
+      "gap_pct": 39.379
     }
   ]
 }
