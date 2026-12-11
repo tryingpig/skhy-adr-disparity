@@ -10,8 +10,8 @@
   "ccy_decimals": 1,
   "market": "TWSE",
   "note": "1 ADR = 보통주 5주",
-  "updated_at": "2026-12-10T19:42:31+09:00",
-  "as_of_date": "2026-12-10",
+  "updated_at": "2026-12-11T20:44:42+09:00",
+  "as_of_date": "2026-12-11",
   "zones": {
     "premium_hi": 3.0,
     "premium": 1.0,
@@ -19,2103 +19,2103 @@
     "discount_hi": -3.0
   },
   "current": {
-    "stock_local": 2110.0,
-    "adr_usd": 341.43,
-    "fx": 33.037,
-    "adr_local": 2255.9644,
-    "adr_fair_usd": 319.3389,
-    "gap_pct": 6.9177,
+    "stock_local": 2010.0,
+    "adr_usd": 324.26,
+    "fx": 33.044,
+    "adr_local": 2142.9695,
+    "adr_fair_usd": 304.1399,
+    "gap_pct": 6.6154,
     "zone": "premium_hi"
   },
   "stats": {
     "window": 60,
-    "mean": 12.588,
-    "std": 4.591,
-    "zscore": -1.24,
-    "percentile": 20.0,
-    "min": 3.217,
-    "max": 21.003
+    "mean": 12.053,
+    "std": 4.781,
+    "zscore": -1.14,
+    "percentile": 21.7,
+    "min": 1.424,
+    "max": 20.627
   },
   "series": [
     {
-      "date": "2025-12-10",
-      "stock_local": 1481.8583,
-      "adr_usd": 306.892,
-      "fx": 31.151,
-      "adr_local": 1911.9985,
-      "gap_pct": 29.0271
-    },
-    {
       "date": "2025-12-11",
       "stock_local": 1452.2211,
-      "adr_usd": 302.4717,
+      "adr_usd": 301.5327,
       "fx": 31.077,
-      "adr_local": 1879.9826,
-      "gap_pct": 29.4557
+      "adr_local": 1874.146,
+      "gap_pct": 29.0538
     },
     {
       "date": "2025-12-12",
       "stock_local": 1462.1002,
-      "adr_usd": 289.7617,
+      "adr_usd": 288.8621,
       "fx": 31.1801,
-      "adr_local": 1806.9595,
-      "gap_pct": 23.5866
+      "adr_local": 1801.3497,
+      "gap_pct": 23.2029
     },
     {
       "date": "2025-12-15",
-      "stock_local": 1432.463,
-      "adr_usd": 285.4952,
+      "stock_local": 1432.4629,
+      "adr_usd": 284.6089,
       "fx": 31.3201,
-      "adr_local": 1788.3477,
-      "gap_pct": 24.8443
+      "adr_local": 1782.7956,
+      "gap_pct": 24.4567
     },
     {
       "date": "2025-12-16",
-      "stock_local": 1417.6443,
-      "adr_usd": 284.632,
+      "stock_local": 1417.6444,
+      "adr_usd": 283.7484,
       "fx": 31.3287,
-      "adr_local": 1783.43,
-      "gap_pct": 25.8024
+      "adr_local": 1777.8933,
+      "gap_pct": 25.4118
     },
     {
       "date": "2025-12-17",
-      "stock_local": 1412.7048,
-      "adr_usd": 274.7993,
+      "stock_local": 1412.705,
+      "adr_usd": 273.9462,
       "fx": 31.469,
-      "adr_local": 1729.5317,
-      "gap_pct": 22.427
+      "adr_local": 1724.1624,
+      "gap_pct": 22.0469
     },
     {
       "date": "2025-12-18",
-      "stock_local": 1412.7048,
-      "adr_usd": 282.4591,
+      "stock_local": 1412.705,
+      "adr_usd": 281.5822,
       "fx": 31.6321,
-      "adr_local": 1786.9547,
-      "gap_pct": 26.4917
+      "adr_local": 1781.4069,
+      "gap_pct": 26.099
     },
     {
       "date": "2025-12-19",
-      "stock_local": 1412.7048,
-      "adr_usd": 286.6958,
+      "stock_local": 1412.705,
+      "adr_usd": 285.8057,
       "fx": 31.5141,
-      "adr_local": 1806.9918,
-      "gap_pct": 27.9101
+      "adr_local": 1801.382,
+      "gap_pct": 27.513
     },
     {
       "date": "2025-12-22",
-      "stock_local": 1447.2816,
-      "adr_usd": 290.992,
+      "stock_local": 1447.2815,
+      "adr_usd": 290.0885,
       "fx": 31.5039,
-      "adr_local": 1833.4764,
-      "gap_pct": 26.6842
+      "adr_local": 1827.784,
+      "gap_pct": 26.2908
     },
     {
       "date": "2025-12-23",
-      "stock_local": 1471.9791,
-      "adr_usd": 294.6334,
+      "stock_local": 1471.9792,
+      "adr_usd": 293.7186,
       "fx": 31.5322,
-      "adr_local": 1858.0876,
-      "gap_pct": 26.2306
+      "adr_local": 1852.3189,
+      "gap_pct": 25.8387
     },
     {
       "date": "2025-12-24",
-      "stock_local": 1476.9187,
-      "adr_usd": 296.4689,
+      "stock_local": 1476.9188,
+      "adr_usd": 295.5485,
       "fx": 31.4895,
-      "adr_local": 1867.1315,
-      "gap_pct": 26.4207
+      "adr_local": 1861.3349,
+      "gap_pct": 26.0282
     },
     {
       "date": "2025-12-26",
       "stock_local": 1491.7373,
-      "adr_usd": 300.4774,
+      "adr_usd": 299.5446,
       "fx": 31.5702,
-      "adr_local": 1897.2262,
-      "gap_pct": 27.1823
+      "adr_local": 1891.3363,
+      "gap_pct": 26.7875
     },
     {
       "date": "2025-12-29",
       "stock_local": 1511.4954,
-      "adr_usd": 298.5724,
+      "adr_usd": 297.6454,
       "fx": 31.38,
-      "adr_local": 1873.8403,
-      "gap_pct": 23.9726
+      "adr_local": 1868.0228,
+      "gap_pct": 23.5877
     },
     {
       "date": "2025-12-30",
-      "stock_local": 1501.6163,
-      "adr_usd": 297.2428,
+      "stock_local": 1501.6162,
+      "adr_usd": 296.32,
       "fx": 31.3178,
-      "adr_local": 1861.7981,
-      "gap_pct": 23.9863
+      "adr_local": 1856.0182,
+      "gap_pct": 23.6014
     },
     {
       "date": "2025-12-31",
-      "stock_local": 1531.2535,
-      "adr_usd": 301.5192,
+      "stock_local": 1531.2534,
+      "adr_usd": 300.5831,
       "fx": 31.2436,
-      "adr_local": 1884.1093,
-      "gap_pct": 23.0436
+      "adr_local": 1878.2599,
+      "gap_pct": 22.6616
     },
     {
       "date": "2026-01-02",
-      "stock_local": 1565.8302,
-      "adr_usd": 317.1165,
+      "stock_local": 1565.8301,
+      "adr_usd": 316.1321,
       "fx": 31.3035,
-      "adr_local": 1985.3715,
-      "gap_pct": 26.7935
+      "adr_local": 1979.2081,
+      "gap_pct": 26.3999
     },
     {
       "date": "2026-01-05",
       "stock_local": 1649.8021,
-      "adr_usd": 319.736,
+      "adr_usd": 318.7433,
       "fx": 31.3587,
-      "adr_local": 2005.3008,
-      "gap_pct": 21.548
+      "adr_local": 1999.0752,
+      "gap_pct": 21.1706
     },
     {
       "date": "2026-01-06",
-      "stock_local": 1684.3788,
-      "adr_usd": 324.8755,
+      "stock_local": 1684.3789,
+      "adr_usd": 323.8669,
       "fx": 31.4746,
-      "adr_local": 2045.0656,
-      "gap_pct": 21.4136
+      "adr_local": 2038.7165,
+      "gap_pct": 21.0367
     },
     {
       "date": "2026-01-07",
       "stock_local": 1654.7417,
-      "adr_usd": 316.1938,
+      "adr_usd": 315.2122,
       "fx": 31.4921,
-      "adr_local": 1991.5214,
-      "gap_pct": 20.3524
+      "adr_local": 1985.3387,
+      "gap_pct": 19.9788
     },
     {
       "date": "2026-01-08",
       "stock_local": 1664.6207,
-      "adr_usd": 315.5291,
+      "adr_usd": 314.5495,
       "fx": 31.4491,
-      "adr_local": 1984.621,
-      "gap_pct": 19.2236
+      "adr_local": 1978.4596,
+      "gap_pct": 18.8535
     },
     {
       "date": "2026-01-09",
       "stock_local": 1659.6812,
-      "adr_usd": 321.1052,
+      "adr_usd": 320.1083,
       "fx": 31.5448,
-      "adr_local": 2025.8398,
-      "gap_pct": 22.062
+      "adr_local": 2019.5507,
+      "gap_pct": 21.6831
     },
     {
       "date": "2026-01-12",
-      "stock_local": 1669.5602,
-      "adr_usd": 329.1817,
+      "stock_local": 1669.5604,
+      "adr_usd": 328.1597,
       "fx": 31.5933,
-      "adr_local": 2079.9872,
-      "gap_pct": 24.5829
+      "adr_local": 2073.5296,
+      "gap_pct": 24.1961
     },
     {
       "date": "2026-01-13",
       "stock_local": 1689.3184,
-      "adr_usd": 328.6261,
+      "adr_usd": 327.6058,
       "fx": 31.5699,
-      "adr_local": 2074.9385,
-      "gap_pct": 22.827
+      "adr_local": 2068.4967,
+      "gap_pct": 22.4456
     },
     {
       "date": "2026-01-14",
       "stock_local": 1689.3184,
-      "adr_usd": 324.558,
+      "adr_usd": 323.5504,
       "fx": 31.6169,
-      "adr_local": 2052.3038,
-      "gap_pct": 21.4871
+      "adr_local": 2045.9324,
+      "gap_pct": 21.1099
     },
     {
       "date": "2026-01-15",
-      "stock_local": 1669.5602,
-      "adr_usd": 338.9747,
+      "stock_local": 1669.5604,
+      "adr_usd": 337.9223,
       "fx": 31.5107,
-      "adr_local": 2136.2662,
-      "gap_pct": 27.9538
+      "adr_local": 2129.6339,
+      "gap_pct": 27.5566
     },
     {
       "date": "2026-01-16",
-      "stock_local": 1718.9554,
-      "adr_usd": 339.7288,
+      "stock_local": 1718.9556,
+      "adr_usd": 338.674,
       "fx": 31.5642,
-      "adr_local": 2144.6533,
-      "gap_pct": 24.7649
+      "adr_local": 2137.995,
+      "gap_pct": 24.3776
     },
     {
       "date": "2026-01-19",
-      "stock_local": 1738.7137,
-      "adr_usd": 339.7288,
+      "stock_local": 1738.7136,
+      "adr_usd": 338.674,
       "fx": 31.608,
-      "adr_local": 2147.6293,
-      "gap_pct": 23.5183
+      "adr_local": 2140.9618,
+      "gap_pct": 23.1348
     },
     {
       "date": "2026-01-20",
-      "stock_local": 1753.5322,
-      "adr_usd": 324.6077,
+      "stock_local": 1753.5321,
+      "adr_usd": 323.5999,
       "fx": 31.549,
-      "adr_local": 2048.2094,
-      "gap_pct": 16.8048
+      "adr_local": 2041.8507,
+      "gap_pct": 16.4422
     },
     {
       "date": "2026-01-21",
-      "stock_local": 1718.9554,
-      "adr_usd": 323.5758,
+      "stock_local": 1718.9556,
+      "adr_usd": 322.5712,
       "fx": 31.6823,
-      "adr_local": 2050.325,
-      "gap_pct": 19.2774
+      "adr_local": 2043.9597,
+      "gap_pct": 18.9071
     },
     {
       "date": "2026-01-22",
-      "stock_local": 1738.7137,
-      "adr_usd": 324.816,
+      "stock_local": 1738.7136,
+      "adr_usd": 323.8076,
       "fx": 31.64,
-      "adr_local": 2055.4359,
-      "gap_pct": 18.2159
+      "adr_local": 2049.0544,
+      "gap_pct": 17.8489
     },
     {
       "date": "2026-01-23",
-      "stock_local": 1748.5928,
-      "adr_usd": 332.2575,
+      "stock_local": 1748.5927,
+      "adr_usd": 331.226,
       "fx": 31.584,
-      "adr_local": 2098.8042,
-      "gap_pct": 20.0282
+      "adr_local": 2092.2885,
+      "gap_pct": 19.6556
     },
     {
       "date": "2026-01-26",
-      "stock_local": 1733.774,
-      "adr_usd": 330.1144,
+      "stock_local": 1733.7742,
+      "adr_usd": 329.0895,
       "fx": 31.3708,
-      "adr_local": 2071.1904,
-      "gap_pct": 19.4614
+      "adr_local": 2064.7602,
+      "gap_pct": 19.0905
     },
     {
       "date": "2026-01-27",
-      "stock_local": 1758.4718,
-      "adr_usd": 335.7004,
+      "stock_local": 1758.4717,
+      "adr_usd": 334.6582,
       "fx": 31.4405,
-      "adr_local": 2110.918,
-      "gap_pct": 20.0428
+      "adr_local": 2104.3645,
+      "gap_pct": 19.6701
     },
     {
       "date": "2026-01-28",
       "stock_local": 1797.988,
-      "adr_usd": 339.6295,
+      "adr_usd": 338.5752,
       "fx": 31.1103,
-      "adr_local": 2113.1954,
-      "gap_pct": 17.5311
+      "adr_local": 2106.635,
+      "gap_pct": 17.1662
     },
     {
       "date": "2026-01-29",
       "stock_local": 1783.1694,
-      "adr_usd": 336.901,
+      "adr_usd": 335.855,
       "fx": 31.2696,
-      "adr_local": 2106.9519,
-      "gap_pct": 18.1577
+      "adr_local": 2100.4106,
+      "gap_pct": 17.7909
     },
     {
       "date": "2026-01-30",
-      "stock_local": 1753.5322,
-      "adr_usd": 327.9811,
+      "stock_local": 1753.5321,
+      "adr_usd": 326.9629,
       "fx": 31.3617,
-      "adr_local": 2057.2092,
-      "gap_pct": 17.318
+      "adr_local": 2050.8224,
+      "gap_pct": 16.9538
     },
     {
       "date": "2026-02-02",
-      "stock_local": 1743.6532,
-      "adr_usd": 338.6969,
+      "stock_local": 1743.6531,
+      "adr_usd": 337.6454,
       "fx": 31.583,
-      "adr_local": 2139.4127,
-      "gap_pct": 22.6971
+      "adr_local": 2132.7707,
+      "gap_pct": 22.3162
     },
     {
       "date": "2026-02-03",
       "stock_local": 1778.2299,
-      "adr_usd": 333.1306,
+      "adr_usd": 332.0964,
       "fx": 31.5771,
-      "adr_local": 2103.86,
-      "gap_pct": 18.312
+      "adr_local": 2097.3283,
+      "gap_pct": 17.9447
     },
     {
       "date": "2026-02-04",
-      "stock_local": 1763.4114,
-      "adr_usd": 323.1987,
+      "stock_local": 1763.4113,
+      "adr_usd": 322.1953,
       "fx": 31.5732,
-      "adr_local": 2040.8836,
-      "gap_pct": 15.735
+      "adr_local": 2034.5476,
+      "gap_pct": 15.3757
     },
     {
       "date": "2026-02-05",
-      "stock_local": 1743.6532,
-      "adr_usd": 328.1498,
+      "stock_local": 1743.6531,
+      "adr_usd": 327.1311,
       "fx": 31.6571,
-      "adr_local": 2077.6543,
-      "gap_pct": 19.1552
+      "adr_local": 2071.2043,
+      "gap_pct": 18.7853
     },
     {
       "date": "2026-02-06",
-      "stock_local": 1758.4718,
-      "adr_usd": 346.1285,
+      "stock_local": 1758.4717,
+      "adr_usd": 345.0539,
       "fx": 31.6488,
-      "adr_local": 2190.9102,
-      "gap_pct": 24.5917
+      "adr_local": 2184.1081,
+      "gap_pct": 24.2049
     },
     {
       "date": "2026-02-09",
-      "stock_local": 1793.0485,
-      "adr_usd": 352.6373,
+      "stock_local": 1793.0483,
+      "adr_usd": 351.5425,
       "fx": 31.575,
-      "adr_local": 2226.9044,
-      "gap_pct": 24.1966
+      "adr_local": 2219.9908,
+      "gap_pct": 23.811
     },
     {
       "date": "2026-02-10",
-      "stock_local": 1857.2625,
-      "adr_usd": 359.0865,
+      "stock_local": 1857.2622,
+      "adr_usd": 357.9718,
       "fx": 31.5612,
-      "adr_local": 2266.6404,
-      "gap_pct": 22.042
+      "adr_local": 2259.6037,
+      "gap_pct": 21.6631
     },
     {
       "date": "2026-02-11",
-      "stock_local": 1891.839,
-      "adr_usd": 371.1715,
+      "stock_local": 1891.8391,
+      "adr_usd": 370.0192,
       "fx": 31.4787,
-      "adr_local": 2336.7996,
-      "gap_pct": 23.52
+      "adr_local": 2329.5449,
+      "gap_pct": 23.1365
     },
     {
       "date": "2026-02-12",
-      "stock_local": 1891.839,
-      "adr_usd": 365.2283,
+      "stock_local": 1891.8391,
+      "adr_usd": 364.0944,
       "fx": 31.337,
-      "adr_local": 2289.0317,
-      "gap_pct": 20.9951
+      "adr_local": 2281.9254,
+      "gap_pct": 20.6194
     },
     {
       "date": "2026-02-13",
-      "stock_local": 1891.839,
-      "adr_usd": 363.5019,
+      "stock_local": 1891.8391,
+      "adr_usd": 362.3733,
       "fx": 31.4169,
-      "adr_local": 2284.0204,
-      "gap_pct": 20.7302
+      "adr_local": 2276.9293,
+      "gap_pct": 20.3553
     },
     {
       "date": "2026-02-16",
-      "stock_local": 1891.839,
-      "adr_usd": 363.5019,
+      "stock_local": 1891.8391,
+      "adr_usd": 362.3733,
       "fx": 31.369,
-      "adr_local": 2280.5379,
-      "gap_pct": 20.5461
+      "adr_local": 2273.4577,
+      "gap_pct": 20.1718
     },
     {
       "date": "2026-02-17",
-      "stock_local": 1891.839,
-      "adr_usd": 361.3587,
+      "stock_local": 1891.8391,
+      "adr_usd": 360.2369,
       "fx": 31.327,
-      "adr_local": 2264.057,
-      "gap_pct": 19.6749
+      "adr_local": 2257.0281,
+      "gap_pct": 19.3034
     },
     {
       "date": "2026-02-18",
-      "stock_local": 1891.839,
-      "adr_usd": 359.4338,
+      "stock_local": 1891.8391,
+      "adr_usd": 358.318,
       "fx": 31.376,
-      "adr_local": 2255.5192,
-      "gap_pct": 19.2236
+      "adr_local": 2248.5168,
+      "gap_pct": 18.8535
     },
     {
       "date": "2026-02-19",
-      "stock_local": 1891.839,
-      "adr_usd": 357.5784,
+      "stock_local": 1891.8391,
+      "adr_usd": 356.4683,
       "fx": 31.5291,
-      "adr_local": 2254.8252,
-      "gap_pct": 19.187
+      "adr_local": 2247.8249,
+      "gap_pct": 18.8169
     },
     {
       "date": "2026-02-20",
-      "stock_local": 1891.839,
-      "adr_usd": 367.6492,
+      "stock_local": 1891.8391,
+      "adr_usd": 366.5079,
       "fx": 31.579,
-      "adr_local": 2321.999,
-      "gap_pct": 22.7377
+      "adr_local": 2314.7905,
+      "gap_pct": 22.3566
     },
     {
       "date": "2026-02-23",
       "stock_local": 1877.0204,
-      "adr_usd": 367.1531,
+      "adr_usd": 366.0133,
       "fx": 31.511,
-      "adr_local": 2313.8725,
-      "gap_pct": 23.2737
+      "adr_local": 2306.6892,
+      "gap_pct": 22.891
     },
     {
       "date": "2026-02-24",
-      "stock_local": 1941.2343,
-      "adr_usd": 382.7406,
+      "stock_local": 1941.2344,
+      "adr_usd": 381.5523,
       "fx": 31.4348,
-      "adr_local": 2406.2746,
-      "gap_pct": 23.9559
+      "adr_local": 2398.8042,
+      "gap_pct": 23.5711
     },
     {
       "date": "2026-02-25",
       "stock_local": 1990.6295,
-      "adr_usd": 384.7051,
+      "adr_usd": 383.5108,
       "fx": 31.3771,
-      "adr_local": 2414.1863,
-      "gap_pct": 21.2775
+      "adr_local": 2406.6914,
+      "gap_pct": 20.901
     },
     {
       "date": "2026-02-26",
       "stock_local": 1970.8713,
-      "adr_usd": 373.8703,
+      "adr_usd": 372.7096,
       "fx": 31.2691,
-      "adr_local": 2338.1178,
-      "gap_pct": 18.6337
+      "adr_local": 2330.8587,
+      "gap_pct": 18.2654
     },
     {
       "date": "2026-02-27",
       "stock_local": 1970.8713,
-      "adr_usd": 371.6577,
+      "adr_usd": 370.5039,
       "fx": 31.2468,
-      "adr_local": 2322.6228,
-      "gap_pct": 17.8475
+      "adr_local": 2315.4121,
+      "gap_pct": 17.4816
     },
     {
       "date": "2026-03-02",
       "stock_local": 1951.1133,
-      "adr_usd": 366.2303,
+      "adr_usd": 365.0934,
       "fx": 31.375,
-      "adr_local": 2298.0954,
-      "gap_pct": 17.7838
+      "adr_local": 2290.961,
+      "gap_pct": 17.4181
     },
     {
       "date": "2026-03-03",
-      "stock_local": 1911.597,
-      "adr_usd": 350.3751,
+      "stock_local": 1911.5972,
+      "adr_usd": 349.2873,
       "fx": 31.535,
-      "adr_local": 2209.8155,
-      "gap_pct": 15.6005
+      "adr_local": 2202.9551,
+      "gap_pct": 15.2416
     },
     {
       "date": "2026-03-04",
       "stock_local": 1842.4437,
-      "adr_usd": 354.6515,
+      "adr_usd": 353.5504,
       "fx": 31.734,
-      "adr_local": 2250.9018,
-      "gap_pct": 22.1694
+      "adr_local": 2243.9135,
+      "gap_pct": 21.7901
     },
     {
       "date": "2026-03-05",
       "stock_local": 1877.0204,
-      "adr_usd": 351.0994,
+      "adr_usd": 350.0094,
       "fx": 31.63,
-      "adr_local": 2221.0545,
-      "gap_pct": 18.3287
+      "adr_local": 2214.1592,
+      "gap_pct": 17.9614
     },
     {
       "date": "2026-03-06",
       "stock_local": 1867.1414,
-      "adr_usd": 336.2462,
+      "adr_usd": 335.2023,
       "fx": 31.9059,
-      "adr_local": 2145.6472,
-      "gap_pct": 14.9162
+      "adr_local": 2138.986,
+      "gap_pct": 14.5594
     },
     {
       "date": "2026-03-09",
-      "stock_local": 1788.109,
-      "adr_usd": 345.9796,
+      "stock_local": 1788.1088,
+      "adr_usd": 344.9055,
       "fx": 31.8023,
-      "adr_local": 2200.5897,
-      "gap_pct": 23.068
+      "adr_local": 2193.7577,
+      "gap_pct": 22.6859
     },
     {
       "date": "2026-03-10",
-      "stock_local": 1827.6251,
-      "adr_usd": 344.3822,
+      "stock_local": 1827.6252,
+      "adr_usd": 343.313,
       "fx": 31.802,
-      "adr_local": 2190.4084,
-      "gap_pct": 19.85
+      "adr_local": 2183.6079,
+      "gap_pct": 19.4779
     },
     {
       "date": "2026-03-11",
       "stock_local": 1916.5366,
-      "adr_usd": 351.7939,
+      "adr_usd": 350.7018,
       "fx": 31.7739,
-      "adr_local": 2235.5727,
-      "gap_pct": 16.6465
+      "adr_local": 2228.6324,
+      "gap_pct": 16.2844
     },
     {
       "date": "2026-03-12",
-      "stock_local": 1862.2018,
-      "adr_usd": 334.0832,
+      "stock_local": 1862.2019,
+      "adr_usd": 333.046,
       "fx": 31.8115,
-      "adr_local": 2125.5373,
-      "gap_pct": 14.1411
+      "adr_local": 2118.9383,
+      "gap_pct": 13.7867
     },
     {
       "date": "2026-03-13",
       "stock_local": 1842.4437,
-      "adr_usd": 335.6707,
+      "adr_usd": 334.6286,
       "fx": 31.8958,
-      "adr_local": 2141.2968,
-      "gap_pct": 16.2205
+      "adr_local": 2134.6492,
+      "gap_pct": 15.8597
     },
     {
       "date": "2026-03-16",
-      "stock_local": 1822.6857,
-      "adr_usd": 337.5757,
+      "stock_local": 1822.6855,
+      "adr_usd": 336.5277,
       "fx": 32.1631,
-      "adr_local": 2171.4964,
-      "gap_pct": 19.1372
+      "adr_local": 2164.7548,
+      "gap_pct": 18.7673
     },
     {
       "date": "2026-03-17",
-      "stock_local": 1853.4105,
-      "adr_usd": 344.2481,
+      "stock_local": 1853.4106,
+      "adr_usd": 343.1794,
       "fx": 31.945,
-      "adr_local": 2199.4013,
-      "gap_pct": 18.6678
+      "adr_local": 2192.5731,
+      "gap_pct": 18.2994
     },
     {
       "date": "2026-03-18",
       "stock_local": 1888.1001,
-      "adr_usd": 337.8702,
+      "adr_usd": 336.8213,
       "fx": 31.885,
-      "adr_local": 2154.5985,
-      "gap_pct": 14.1146
+      "adr_local": 2147.9094,
+      "gap_pct": 13.7604
     },
     {
       "date": "2026-03-19",
-      "stock_local": 1833.588,
-      "adr_usd": 337.0941,
+      "stock_local": 1833.5881,
+      "adr_usd": 336.0476,
       "fx": 32.0312,
-      "adr_local": 2159.506,
-      "gap_pct": 17.7749
+      "adr_local": 2152.8017,
+      "gap_pct": 17.4092
     },
     {
       "date": "2026-03-20",
-      "stock_local": 1823.6768,
-      "adr_usd": 327.5919,
+      "stock_local": 1823.6766,
+      "adr_usd": 326.5749,
       "fx": 31.8021,
-      "adr_local": 2083.6221,
-      "gap_pct": 14.2539
+      "adr_local": 2077.1534,
+      "gap_pct": 13.8992
     },
     {
       "date": "2026-03-23",
-      "stock_local": 1793.9429,
-      "adr_usd": 336.7558,
+      "stock_local": 1793.9427,
+      "adr_usd": 335.7104,
       "fx": 32.0217,
-      "adr_local": 2156.6989,
-      "gap_pct": 20.2212
+      "adr_local": 2150.0034,
+      "gap_pct": 19.8479
     },
     {
       "date": "2026-03-24",
-      "stock_local": 1793.9429,
-      "adr_usd": 341.5318,
+      "stock_local": 1793.9427,
+      "adr_usd": 340.4715,
       "fx": 31.862,
-      "adr_local": 2176.3774,
-      "gap_pct": 21.3181
+      "adr_local": 2169.6205,
+      "gap_pct": 20.9415
     },
     {
       "date": "2026-03-25",
-      "stock_local": 1828.6324,
-      "adr_usd": 346.0093,
+      "stock_local": 1828.6323,
+      "adr_usd": 344.9351,
       "fx": 31.9258,
-      "adr_local": 2209.3246,
-      "gap_pct": 20.8184
+      "adr_local": 2202.4656,
+      "gap_pct": 20.4433
     },
     {
       "date": "2026-03-26",
-      "stock_local": 1823.6768,
-      "adr_usd": 324.4776,
+      "stock_local": 1823.6766,
+      "adr_usd": 323.4702,
       "fx": 31.9359,
-      "adr_local": 2072.4966,
-      "gap_pct": 13.6439
+      "adr_local": 2066.0627,
+      "gap_pct": 13.2911
     },
     {
       "date": "2026-03-27",
-      "stock_local": 1803.8541,
-      "adr_usd": 325.1044,
+      "stock_local": 1803.8542,
+      "adr_usd": 324.0952,
       "fx": 31.93,
-      "adr_local": 2076.1169,
-      "gap_pct": 15.0934
+      "adr_local": 2069.6717,
+      "gap_pct": 14.7361
     },
     {
       "date": "2026-03-30",
       "stock_local": 1764.209,
-      "adr_usd": 314.9157,
+      "adr_usd": 313.938,
       "fx": 31.977,
-      "adr_local": 2014.0119,
-      "gap_pct": 14.1595
+      "adr_local": 2007.7592,
+      "gap_pct": 13.8051
     },
     {
       "date": "2026-03-31",
       "stock_local": 1744.3865,
-      "adr_usd": 336.2583,
+      "adr_usd": 335.2144,
       "fx": 32.039,
-      "adr_local": 2154.6762,
-      "gap_pct": 23.5206
+      "adr_local": 2147.9868,
+      "gap_pct": 23.1371
     },
     {
       "date": "2026-04-01",
       "stock_local": 1838.5437,
-      "adr_usd": 339.7806,
+      "adr_usd": 338.7257,
       "fx": 31.9379,
-      "adr_local": 2170.3759,
-      "gap_pct": 18.0486
+      "adr_local": 2163.6378,
+      "gap_pct": 17.6822
     },
     {
       "date": "2026-04-02",
-      "stock_local": 1793.9429,
-      "adr_usd": 337.3429,
+      "stock_local": 1793.9427,
+      "adr_usd": 336.2956,
       "fx": 32.002,
-      "adr_local": 2159.1294,
-      "gap_pct": 20.3566
+      "adr_local": 2152.426,
+      "gap_pct": 19.983
     },
     {
       "date": "2026-04-03",
-      "stock_local": 1793.9429,
-      "adr_usd": 337.3429,
+      "stock_local": 1793.9427,
+      "adr_usd": 336.2956,
       "fx": 31.9381,
-      "adr_local": 2154.8183,
-      "gap_pct": 20.1163
+      "adr_local": 2148.1283,
+      "gap_pct": 19.7434
     },
     {
       "date": "2026-04-06",
-      "stock_local": 1793.9429,
-      "adr_usd": 340.0493,
+      "stock_local": 1793.9427,
+      "adr_usd": 338.9936,
       "fx": 31.963,
-      "adr_local": 2173.7988,
-      "gap_pct": 21.1744
+      "adr_local": 2167.0504,
+      "gap_pct": 20.7982
     },
     {
       "date": "2026-04-07",
       "stock_local": 1843.4993,
-      "adr_usd": 343.5915,
+      "adr_usd": 342.5247,
       "fx": 31.914,
-      "adr_local": 2193.0755,
-      "gap_pct": 18.9626
+      "adr_local": 2186.2669,
+      "gap_pct": 18.5933
     },
     {
       "date": "2026-04-08",
-      "stock_local": 1932.7008,
-      "adr_usd": 364.0684,
+      "stock_local": 1932.7009,
+      "adr_usd": 362.9381,
       "fx": 31.894,
-      "adr_local": 2322.3196,
-      "gap_pct": 20.1593
+      "adr_local": 2315.1097,
+      "gap_pct": 19.7862
     },
     {
       "date": "2026-04-09",
       "stock_local": 1937.6565,
-      "adr_usd": 363.6605,
+      "adr_usd": 362.5315,
       "fx": 31.7204,
-      "adr_local": 2307.091,
-      "gap_pct": 19.066
+      "adr_local": 2299.9286,
+      "gap_pct": 18.6964
     },
     {
       "date": "2026-04-10",
-      "stock_local": 1982.2572,
-      "adr_usd": 368.7449,
+      "stock_local": 1982.2573,
+      "adr_usd": 367.6001,
       "fx": 31.7258,
-      "adr_local": 2339.7454,
-      "gap_pct": 18.0344
+      "adr_local": 2332.4814,
+      "gap_pct": 17.6679
     },
     {
       "date": "2026-04-13",
-      "stock_local": 1972.3459,
-      "adr_usd": 367.7201,
+      "stock_local": 1972.3461,
+      "adr_usd": 366.5784,
       "fx": 31.767,
-      "adr_local": 2336.2727,
-      "gap_pct": 18.4515
+      "adr_local": 2329.0194,
+      "gap_pct": 18.0837
     },
     {
       "date": "2026-04-14",
-      "stock_local": 2036.7695,
-      "adr_usd": 377.9884,
+      "stock_local": 2036.7693,
+      "adr_usd": 376.8149,
       "fx": 31.6412,
-      "adr_local": 2392.0013,
-      "gap_pct": 17.4409
+      "adr_local": 2384.5751,
+      "gap_pct": 17.0763
     },
     {
       "date": "2026-04-15",
       "stock_local": 2061.5476,
-      "adr_usd": 373.2224,
+      "adr_usd": 372.0637,
       "fx": 31.517,
-      "adr_local": 2352.57,
-      "gap_pct": 14.1167
+      "adr_local": 2345.2663,
+      "gap_pct": 13.7624
     },
     {
       "date": "2026-04-16",
-      "stock_local": 2066.5034,
-      "adr_usd": 361.5312,
+      "stock_local": 2066.5032,
+      "adr_usd": 360.4088,
       "fx": 31.587,
-      "adr_local": 2283.9371,
-      "gap_pct": 10.5218
+      "adr_local": 2276.8466,
+      "gap_pct": 10.1787
     },
     {
       "date": "2026-04-17",
-      "stock_local": 2011.9911,
-      "adr_usd": 368.6454,
+      "stock_local": 2011.9912,
+      "adr_usd": 367.5009,
       "fx": 31.558,
-      "adr_local": 2326.7425,
-      "gap_pct": 15.6438
+      "adr_local": 2319.5188,
+      "gap_pct": 15.2847
     },
     {
       "date": "2026-04-20",
       "stock_local": 2007.0355,
-      "adr_usd": 364.4067,
+      "adr_usd": 363.2754,
       "fx": 31.468,
-      "adr_local": 2293.4301,
-      "gap_pct": 14.2695
+      "adr_local": 2286.31,
+      "gap_pct": 13.9148
     },
     {
       "date": "2026-04-21",
-      "stock_local": 2031.8136,
-      "adr_usd": 366.2375,
+      "stock_local": 2031.8138,
+      "adr_usd": 365.1005,
       "fx": 31.419,
-      "adr_local": 2301.3634,
-      "gap_pct": 13.2665
+      "adr_local": 2294.2185,
+      "gap_pct": 12.9148
     },
     {
       "date": "2026-04-22",
-      "stock_local": 2031.8136,
-      "adr_usd": 385.5006,
+      "stock_local": 2031.8138,
+      "adr_usd": 384.3038,
       "fx": 31.482,
-      "adr_local": 2427.2661,
-      "gap_pct": 19.463
+      "adr_local": 2419.7305,
+      "gap_pct": 19.0921
     },
     {
       "date": "2026-04-23",
       "stock_local": 2061.5476,
-      "adr_usd": 380.7445,
+      "adr_usd": 379.5625,
       "fx": 31.4668,
-      "adr_local": 2396.1623,
-      "gap_pct": 16.2312
+      "adr_local": 2388.7235,
+      "gap_pct": 15.8704
     },
     {
       "date": "2026-04-24",
       "stock_local": 2165.6162,
-      "adr_usd": 400.4454,
+      "adr_usd": 399.2022,
       "fx": 31.53,
-      "adr_local": 2525.209,
-      "gap_pct": 16.6046
+      "adr_local": 2517.3692,
+      "gap_pct": 16.2426
     },
     {
       "date": "2026-04-27",
       "stock_local": 2244.9065,
-      "adr_usd": 402.9528,
+      "adr_usd": 401.7018,
       "fx": 31.44,
-      "adr_local": 2533.7674,
-      "gap_pct": 12.8674
+      "adr_local": 2525.9012,
+      "gap_pct": 12.517
     },
     {
       "date": "2026-04-28",
       "stock_local": 2195.3499,
-      "adr_usd": 390.3761,
+      "adr_usd": 389.1641,
       "fx": 31.4557,
-      "adr_local": 2455.9105,
-      "gap_pct": 11.8688
+      "adr_local": 2448.286,
+      "gap_pct": 11.5214
     },
     {
       "date": "2026-04-29",
       "stock_local": 2160.6604,
-      "adr_usd": 391.8586,
+      "adr_usd": 390.6421,
       "fx": 31.513,
-      "adr_local": 2469.7281,
-      "gap_pct": 14.3043
+      "adr_local": 2462.0607,
+      "gap_pct": 13.9495
     },
     {
       "date": "2026-04-30",
-      "stock_local": 2116.0596,
-      "adr_usd": 394.0775,
+      "stock_local": 2116.0598,
+      "adr_usd": 392.854,
       "fx": 31.6265,
-      "adr_local": 2492.6581,
-      "gap_pct": 17.7972
+      "adr_local": 2484.9194,
+      "gap_pct": 17.4314
     },
     {
       "date": "2026-05-01",
-      "stock_local": 2116.0596,
-      "adr_usd": 395.6794,
+      "stock_local": 2116.0598,
+      "adr_usd": 394.451,
       "fx": 31.569,
-      "adr_local": 2498.2407,
-      "gap_pct": 18.061
+      "adr_local": 2490.4847,
+      "gap_pct": 17.6944
     },
     {
       "date": "2026-05-04",
       "stock_local": 2254.8176,
-      "adr_usd": 399.5997,
+      "adr_usd": 398.3591,
       "fx": 31.554,
-      "adr_local": 2521.7937,
-      "gap_pct": 11.8402
+      "adr_local": 2513.9645,
+      "gap_pct": 11.493
     },
     {
       "date": "2026-05-05",
-      "stock_local": 2230.0396,
-      "adr_usd": 392.4357,
+      "stock_local": 2230.0393,
+      "adr_usd": 391.2173,
       "fx": 31.598,
-      "adr_local": 2480.0366,
-      "gap_pct": 11.2104
+      "adr_local": 2472.3371,
+      "gap_pct": 10.8652
     },
     {
       "date": "2026-05-06",
-      "stock_local": 2230.0396,
-      "adr_usd": 417.4001,
+      "stock_local": 2230.0393,
+      "adr_usd": 416.1042,
       "fx": 31.545,
-      "adr_local": 2633.3775,
-      "gap_pct": 18.0866
+      "adr_local": 2625.2017,
+      "gap_pct": 17.72
     },
     {
       "date": "2026-05-07",
-      "stock_local": 2289.5073,
-      "adr_usd": 412.0769,
+      "stock_local": 2289.5071,
+      "adr_usd": 410.7976,
       "fx": 31.3985,
-      "adr_local": 2587.7194,
-      "gap_pct": 13.0252
+      "adr_local": 2579.6856,
+      "gap_pct": 12.6743
     },
     {
       "date": "2026-05-08",
       "stock_local": 2269.6846,
-      "adr_usd": 409.6193,
+      "adr_usd": 408.3476,
       "fx": 31.3921,
-      "adr_local": 2571.7617,
-      "gap_pct": 13.3092
+      "adr_local": 2563.7775,
+      "gap_pct": 12.9574
     },
     {
       "date": "2026-05-11",
-      "stock_local": 2215.1724,
-      "adr_usd": 402.515,
+      "stock_local": 2215.1726,
+      "adr_usd": 401.2654,
       "fx": 31.301,
-      "adr_local": 2519.8245,
-      "gap_pct": 13.753
+      "adr_local": 2512.0016,
+      "gap_pct": 13.3998
     },
     {
       "date": "2026-05-12",
       "stock_local": 2234.9951,
-      "adr_usd": 395.2914,
+      "adr_usd": 394.0641,
       "fx": 31.3518,
-      "adr_local": 2478.6192,
-      "gap_pct": 10.9004
+      "adr_local": 2470.9241,
+      "gap_pct": 10.5561
     },
     {
       "date": "2026-05-13",
       "stock_local": 2200.3057,
-      "adr_usd": 397.7987,
+      "adr_usd": 396.5637,
       "fx": 31.5011,
-      "adr_local": 2506.2196,
-      "gap_pct": 13.9032
+      "adr_local": 2498.4387,
+      "gap_pct": 13.5496
     },
     {
       "date": "2026-05-14",
-      "stock_local": 2249.8621,
-      "adr_usd": 415.6291,
+      "stock_local": 2249.8623,
+      "adr_usd": 414.3387,
       "fx": 31.559,
-      "adr_local": 2623.3675,
-      "gap_pct": 16.6013
+      "adr_local": 2615.2229,
+      "gap_pct": 16.2392
     },
     {
       "date": "2026-05-15",
       "stock_local": 2244.9065,
-      "adr_usd": 402.326,
+      "adr_usd": 401.0769,
       "fx": 31.5644,
-      "adr_local": 2539.8355,
-      "gap_pct": 13.1377
+      "adr_local": 2531.9505,
+      "gap_pct": 12.7865
     },
     {
       "date": "2026-05-18",
-      "stock_local": 2220.1284,
-      "adr_usd": 393.968,
+      "stock_local": 2220.1282,
+      "adr_usd": 392.7449,
       "fx": 31.587,
-      "adr_local": 2488.8535,
-      "gap_pct": 12.104
+      "adr_local": 2481.1268,
+      "gap_pct": 11.756
     },
     {
       "date": "2026-05-19",
       "stock_local": 2185.4387,
-      "adr_usd": 390.6447,
+      "adr_usd": 389.4319,
       "fx": 31.5541,
-      "adr_local": 2465.2885,
-      "gap_pct": 12.8052
+      "adr_local": 2457.6349,
+      "gap_pct": 12.455
     },
     {
       "date": "2026-05-20",
       "stock_local": 2165.6162,
-      "adr_usd": 399.6096,
+      "adr_usd": 398.369,
       "fx": 31.7292,
-      "adr_local": 2535.8587,
-      "gap_pct": 17.0964
+      "adr_local": 2527.9861,
+      "gap_pct": 16.7329
     },
     {
       "date": "2026-05-21",
-      "stock_local": 2210.2168,
-      "adr_usd": 405.1119,
+      "stock_local": 2210.217,
+      "adr_usd": 403.8542,
       "fx": 31.5912,
-      "adr_local": 2559.5944,
-      "gap_pct": 15.8074
+      "adr_local": 2551.6479,
+      "gap_pct": 15.4478
     },
     {
       "date": "2026-05-22",
       "stock_local": 2234.9951,
-      "adr_usd": 402.4951,
+      "adr_usd": 401.2455,
       "fx": 31.5508,
-      "adr_local": 2539.8084,
-      "gap_pct": 13.6382
+      "adr_local": 2531.9236,
+      "gap_pct": 13.2854
     },
     {
       "date": "2026-05-25",
-      "stock_local": 2289.5073,
-      "adr_usd": 402.4951,
+      "stock_local": 2289.5071,
+      "adr_usd": 401.2455,
       "fx": 31.439,
-      "adr_local": 2530.8085,
-      "gap_pct": 10.5394
+      "adr_local": 2522.9517,
+      "gap_pct": 10.1963
     },
     {
       "date": "2026-05-26",
-      "stock_local": 2249.8621,
-      "adr_usd": 410.2561,
+      "stock_local": 2249.8623,
+      "adr_usd": 408.9824,
       "fx": 31.4484,
-      "adr_local": 2580.3795,
-      "gap_pct": 14.6906
+      "adr_local": 2572.3684,
+      "gap_pct": 14.3345
     },
     {
       "date": "2026-05-27",
-      "stock_local": 2279.5962,
-      "adr_usd": 420.614,
+      "stock_local": 2279.5959,
+      "adr_usd": 419.3081,
       "fx": 31.4459,
-      "adr_local": 2645.3169,
-      "gap_pct": 16.0432
+      "adr_local": 2637.1043,
+      "gap_pct": 15.683
     },
     {
       "date": "2026-05-28",
-      "stock_local": 2274.6401,
-      "adr_usd": 422.7333,
+      "stock_local": 2274.6404,
+      "adr_usd": 421.4209,
       "fx": 31.4659,
-      "adr_local": 2660.3366,
-      "gap_pct": 16.9564
+      "adr_local": 2652.0774,
+      "gap_pct": 16.5933
     },
     {
       "date": "2026-05-29",
       "stock_local": 2334.1079,
-      "adr_usd": 416.3554,
+      "adr_usd": 415.0628,
       "fx": 31.424,
-      "adr_local": 2616.7104,
-      "gap_pct": 12.1075
+      "adr_local": 2608.5867,
+      "gap_pct": 11.7595
     },
     {
       "date": "2026-06-01",
       "stock_local": 2334.1079,
-      "adr_usd": 433.4494,
+      "adr_usd": 432.1037,
       "fx": 31.4129,
-      "adr_local": 2723.1806,
-      "gap_pct": 16.669
+      "adr_local": 2714.7261,
+      "gap_pct": 16.3068
     },
     {
       "date": "2026-06-02",
-      "stock_local": 2358.8865,
-      "adr_usd": 444.454,
+      "stock_local": 2358.886,
+      "adr_usd": 443.0742,
       "fx": 31.3305,
-      "adr_local": 2784.9934,
-      "gap_pct": 18.0639
+      "adr_local": 2776.3471,
+      "gap_pct": 17.6974
     },
     {
       "date": "2026-06-03",
       "stock_local": 2403.4871,
-      "adr_usd": 434.5041,
+      "adr_usd": 433.1551,
       "fx": 31.4782,
-      "adr_local": 2735.4814,
-      "gap_pct": 13.813
+      "adr_local": 2726.9888,
+      "gap_pct": 13.4597
     },
     {
       "date": "2026-06-04",
       "stock_local": 2363.8418,
-      "adr_usd": 442.6929,
+      "adr_usd": 441.3185,
       "fx": 31.5055,
-      "adr_local": 2789.4523,
-      "gap_pct": 18.005
+      "adr_local": 2780.7921,
+      "gap_pct": 17.6387
     },
     {
       "date": "2026-06-05",
-      "stock_local": 2344.0193,
-      "adr_usd": 413.0918,
+      "stock_local": 2344.0195,
+      "adr_usd": 411.8094,
       "fx": 31.503,
-      "adr_local": 2602.7262,
-      "gap_pct": 11.0369
+      "adr_local": 2594.6461,
+      "gap_pct": 10.6922
     },
     {
       "date": "2026-06-08",
-      "stock_local": 2274.6401,
-      "adr_usd": 424.6636,
+      "stock_local": 2274.6404,
+      "adr_usd": 423.3452,
       "fx": 31.5881,
-      "adr_local": 2682.8631,
-      "gap_pct": 17.9467
+      "adr_local": 2674.5338,
+      "gap_pct": 17.5805
     },
     {
       "date": "2026-06-09",
-      "stock_local": 2284.5515,
-      "adr_usd": 425.778,
+      "stock_local": 2284.5518,
+      "adr_usd": 424.4561,
       "fx": 31.582,
-      "adr_local": 2689.3841,
-      "gap_pct": 17.7204
+      "adr_local": 2681.0347,
+      "gap_pct": 17.355
     },
     {
       "date": "2026-06-10",
       "stock_local": 2234.9951,
-      "adr_usd": 406.7039,
+      "adr_usd": 405.4413,
       "fx": 31.5409,
-      "adr_local": 2565.5615,
-      "gap_pct": 14.7905
+      "adr_local": 2557.5967,
+      "gap_pct": 14.4341
     },
     {
       "date": "2026-06-11",
       "stock_local": 2235.9888,
-      "adr_usd": 419.9434,
+      "adr_usd": 418.6397,
       "fx": 31.6498,
-      "adr_local": 2658.225,
-      "gap_pct": 18.8836
+      "adr_local": 2649.9724,
+      "gap_pct": 18.5146
     },
     {
       "date": "2026-06-12",
       "stock_local": 2295.6152,
-      "adr_usd": 422.7957,
+      "adr_usd": 421.4832,
       "fx": 31.579,
-      "adr_local": 2670.2934,
-      "gap_pct": 16.3215
+      "adr_local": 2662.0033,
+      "gap_pct": 15.9603
     },
     {
       "date": "2026-06-15",
-      "stock_local": 2360.2107,
-      "adr_usd": 440.219,
+      "stock_local": 2360.2104,
+      "adr_usd": 438.8523,
       "fx": 31.613,
-      "adr_local": 2783.3289,
-      "gap_pct": 17.9271
+      "adr_local": 2774.6878,
+      "gap_pct": 17.561
     },
     {
       "date": "2026-06-16",
-      "stock_local": 2385.0547,
-      "adr_usd": 424.6907,
+      "stock_local": 2385.0549,
+      "adr_usd": 423.3722,
       "fx": 31.5186,
-      "adr_local": 2677.1311,
-      "gap_pct": 12.2461
+      "adr_local": 2668.8198,
+      "gap_pct": 11.8976
     },
     {
       "date": "2026-06-17",
       "stock_local": 2370.1482,
-      "adr_usd": 430.9938,
+      "adr_usd": 429.6557,
       "fx": 31.5639,
-      "adr_local": 2720.7689,
-      "gap_pct": 14.7932
+      "adr_local": 2712.3219,
+      "gap_pct": 14.4368
     },
     {
       "date": "2026-06-18",
-      "stock_local": 2394.9924,
-      "adr_usd": 460.8836,
+      "stock_local": 2394.9927,
+      "adr_usd": 459.4527,
       "fx": 31.6384,
-      "adr_local": 2916.3237,
-      "gap_pct": 21.7676
+      "adr_local": 2907.2698,
+      "gap_pct": 21.3895
     },
     {
       "date": "2026-06-19",
-      "stock_local": 2394.9924,
-      "adr_usd": 460.8836,
+      "stock_local": 2394.9927,
+      "adr_usd": 459.4527,
       "fx": 31.6359,
-      "adr_local": 2916.0934,
-      "gap_pct": 21.7579
+      "adr_local": 2907.0402,
+      "gap_pct": 21.3799
     },
     {
       "date": "2026-06-22",
-      "stock_local": 2494.3699,
-      "adr_usd": 466.4187,
+      "stock_local": 2494.3696,
+      "adr_usd": 464.9707,
       "fx": 31.702,
-      "adr_local": 2957.2813,
-      "gap_pct": 18.5583
+      "adr_local": 2948.1004,
+      "gap_pct": 18.1902
     },
     {
       "date": "2026-06-23",
       "stock_local": 2474.4944,
-      "adr_usd": 435.2224,
+      "adr_usd": 433.8713,
       "fx": 31.687,
-      "adr_local": 2758.1787,
-      "gap_pct": 11.4643
+      "adr_local": 2749.6159,
+      "gap_pct": 11.1183
     },
     {
       "date": "2026-06-24",
       "stock_local": 2375.1172,
-      "adr_usd": 439.6505,
+      "adr_usd": 438.2856,
       "fx": 31.7021,
-      "adr_local": 2787.5692,
-      "gap_pct": 17.3655
+      "adr_local": 2778.9149,
+      "gap_pct": 17.0012
     },
     {
       "date": "2026-06-25",
       "stock_local": 2375.1172,
-      "adr_usd": 433.8262,
+      "adr_usd": 432.4793,
       "fx": 31.808,
-      "adr_local": 2759.8286,
-      "gap_pct": 16.1976
+      "adr_local": 2751.2604,
+      "gap_pct": 15.8368
     },
     {
       "date": "2026-06-26",
       "stock_local": 2325.4285,
-      "adr_usd": 431.1932,
+      "adr_usd": 429.8546,
       "fx": 31.86,
-      "adr_local": 2747.5634,
-      "gap_pct": 18.153
+      "adr_local": 2739.0335,
+      "gap_pct": 17.7862
     },
     {
       "date": "2026-06-29",
       "stock_local": 2355.2417,
-      "adr_usd": 453.8824,
+      "adr_usd": 452.4732,
       "fx": 31.847,
-      "adr_local": 2890.9585,
-      "gap_pct": 22.7457
+      "adr_local": 2881.983,
+      "gap_pct": 22.3646
     },
     {
       "date": "2026-06-30",
-      "stock_local": 2394.9924,
-      "adr_usd": 476.2923,
+      "stock_local": 2394.9927,
+      "adr_usd": 474.8136,
       "fx": 31.8659,
-      "adr_local": 3035.4964,
-      "gap_pct": 26.7435
+      "adr_local": 3026.0725,
+      "gap_pct": 26.35
     },
     {
       "date": "2026-07-01",
-      "stock_local": 2489.4009,
-      "adr_usd": 443.0415,
+      "stock_local": 2489.4011,
+      "adr_usd": 441.666,
       "fx": 31.8344,
-      "adr_local": 2820.7919,
-      "gap_pct": 13.3121
+      "adr_local": 2812.0343,
+      "gap_pct": 12.9603
     },
     {
       "date": "2026-07-02",
       "stock_local": 2449.6499,
-      "adr_usd": 432.9984,
+      "adr_usd": 431.6541,
       "fx": 31.8948,
-      "adr_local": 2762.0794,
-      "gap_pct": 12.754
+      "adr_local": 2753.5045,
+      "gap_pct": 12.404
     },
     {
       "date": "2026-07-03",
       "stock_local": 2429.7747,
-      "adr_usd": 432.9984,
+      "adr_usd": 431.6541,
       "fx": 31.9309,
-      "adr_local": 2765.2057,
-      "gap_pct": 13.805
+      "adr_local": 2756.6211,
+      "gap_pct": 13.4517
     },
     {
       "date": "2026-07-06",
-      "stock_local": 2444.6812,
-      "adr_usd": 450.5812,
+      "stock_local": 2444.6814,
+      "adr_usd": 449.1824,
       "fx": 31.928,
-      "adr_local": 2877.2315,
-      "gap_pct": 17.6935
+      "adr_local": 2868.2989,
+      "gap_pct": 17.3281
     },
     {
       "date": "2026-07-07",
       "stock_local": 2424.8057,
-      "adr_usd": 431.4127,
+      "adr_usd": 430.0733,
       "fx": 32.0549,
-      "adr_local": 2765.778,
-      "gap_pct": 14.0618
+      "adr_local": 2757.1914,
+      "gap_pct": 13.7077
     },
     {
       "date": "2026-07-08",
       "stock_local": 2449.6499,
-      "adr_usd": 435.8109,
+      "adr_usd": 434.4579,
       "fx": 32.1359,
-      "adr_local": 2801.0347,
-      "gap_pct": 14.3443
+      "adr_local": 2792.3387,
+      "gap_pct": 13.9893
     },
     {
       "date": "2026-07-09",
       "stock_local": 2399.9614,
-      "adr_usd": 435.7909,
+      "adr_usd": 434.438,
       "fx": 32.1092,
-      "adr_local": 2798.5794,
-      "gap_pct": 16.6093
+      "adr_local": 2789.891,
+      "gap_pct": 16.2473
     },
     {
       "date": "2026-07-10",
       "stock_local": 2399.9614,
-      "adr_usd": 432.9485,
+      "adr_usd": 431.6044,
       "fx": 32.0972,
-      "adr_local": 2779.2869,
-      "gap_pct": 15.8055
+      "adr_local": 2770.6584,
+      "gap_pct": 15.446
     },
     {
       "date": "2026-07-13",
       "stock_local": 2424.8057,
-      "adr_usd": 420.452,
+      "adr_usd": 419.1467,
       "fx": 32.0991,
-      "adr_local": 2699.2262,
-      "gap_pct": 11.3172
+      "adr_local": 2690.8462,
+      "gap_pct": 10.9716
     },
     {
       "date": "2026-07-14",
       "stock_local": 2404.9302,
-      "adr_usd": 419.2653,
+      "adr_usd": 417.9636,
       "fx": 32.162,
-      "adr_local": 2696.8817,
-      "gap_pct": 12.1397
+      "adr_local": 2688.5091,
+      "gap_pct": 11.7916
     },
     {
       "date": "2026-07-15",
       "stock_local": 2424.8057,
-      "adr_usd": 418.3577,
+      "adr_usd": 417.0589,
       "fx": 32.1339,
-      "adr_local": 2688.6927,
-      "gap_pct": 10.8828
+      "adr_local": 2680.3456,
+      "gap_pct": 10.5386
     },
     {
       "date": "2026-07-16",
       "stock_local": 2454.6189,
-      "adr_usd": 408.6437,
+      "adr_usd": 407.3751,
       "fx": 32.2109,
-      "adr_local": 2632.5563,
-      "gap_pct": 7.2491
+      "adr_local": 2624.3834,
+      "gap_pct": 6.9161
     },
     {
       "date": "2026-07-17",
       "stock_local": 2275.7397,
-      "adr_usd": 397.3041,
+      "adr_usd": 396.0707,
       "fx": 32.2643,
-      "adr_local": 2563.7481,
-      "gap_pct": 12.6556
+      "adr_local": 2555.7889,
+      "gap_pct": 12.3059
     },
     {
       "date": "2026-07-20",
       "stock_local": 2305.553,
-      "adr_usd": 401.2236,
+      "adr_usd": 399.978,
       "fx": 32.313,
-      "adr_local": 2592.9478,
-      "gap_pct": 12.4653
+      "adr_local": 2584.8978,
+      "gap_pct": 12.1162
     },
     {
       "date": "2026-07-21",
-      "stock_local": 2394.9924,
-      "adr_usd": 423.4739,
+      "stock_local": 2394.9927,
+      "adr_usd": 422.1592,
       "fx": 32.2759,
-      "adr_local": 2733.6006,
-      "gap_pct": 14.1382
+      "adr_local": 2725.1138,
+      "gap_pct": 13.7838
     },
     {
       "date": "2026-07-22",
-      "stock_local": 2385.0547,
-      "adr_usd": 420.083,
+      "stock_local": 2385.0549,
+      "adr_usd": 418.7788,
       "fx": 32.3254,
-      "adr_local": 2715.8706,
-      "gap_pct": 13.8704
+      "adr_local": 2707.4388,
+      "gap_pct": 13.5168
     },
     {
       "date": "2026-07-23",
       "stock_local": 2390.0237,
-      "adr_usd": 414.4681,
+      "adr_usd": 413.1813,
       "fx": 32.3791,
-      "adr_local": 2684.0207,
-      "gap_pct": 12.301
+      "adr_local": 2675.688,
+      "gap_pct": 11.9524
     },
     {
       "date": "2026-07-24",
       "stock_local": 2335.3662,
-      "adr_usd": 402.3307,
+      "adr_usd": 401.0816,
       "fx": 32.299,
-      "adr_local": 2598.9756,
-      "gap_pct": 11.2877
+      "adr_local": 2590.9069,
+      "gap_pct": 10.9422
     },
     {
       "date": "2026-07-27",
       "stock_local": 2335.3662,
-      "adr_usd": 398.0222,
+      "adr_usd": 396.7865,
       "fx": 32.3223,
-      "adr_local": 2572.9987,
-      "gap_pct": 10.1754
+      "adr_local": 2565.0106,
+      "gap_pct": 9.8333
     },
     {
       "date": "2026-07-28",
       "stock_local": 2265.802,
-      "adr_usd": 391.2603,
+      "adr_usd": 390.0457,
       "fx": 32.302,
-      "adr_local": 2527.6982,
-      "gap_pct": 11.5587
+      "adr_local": 2519.8508,
+      "gap_pct": 11.2123
     },
     {
       "date": "2026-07-29",
       "stock_local": 2186.3003,
-      "adr_usd": 373.6676,
+      "adr_usd": 372.5075,
       "fx": 32.3638,
-      "adr_local": 2418.6605,
-      "gap_pct": 10.628
+      "adr_local": 2411.1517,
+      "gap_pct": 10.2846
     },
     {
       "date": "2026-07-30",
-      "stock_local": 2191.2693,
-      "adr_usd": 402.2309,
+      "stock_local": 2191.269,
+      "adr_usd": 400.9822,
       "fx": 32.3489,
-      "adr_local": 2602.3456,
-      "gap_pct": 18.7597
+      "adr_local": 2594.2665,
+      "gap_pct": 18.3911
     },
     {
       "date": "2026-07-31",
       "stock_local": 2409.8992,
-      "adr_usd": 403.1684,
+      "adr_usd": 401.9167,
       "fx": 32.395,
-      "adr_local": 2612.1283,
-      "gap_pct": 8.3916
+      "adr_local": 2604.0186,
+      "gap_pct": 8.0551
     },
     {
       "date": "2026-08-03",
       "stock_local": 2355.2417,
-      "adr_usd": 405.0234,
+      "adr_usd": 403.766,
       "fx": 32.2931,
-      "adr_local": 2615.8923,
-      "gap_pct": 11.0668
+      "adr_local": 2607.771,
+      "gap_pct": 10.722
     },
     {
       "date": "2026-08-04",
       "stock_local": 2305.553,
-      "adr_usd": 416.0539,
+      "adr_usd": 414.7622,
       "fx": 32.396,
-      "adr_local": 2695.6962,
-      "gap_pct": 16.9219
+      "adr_local": 2687.3271,
+      "gap_pct": 16.5589
     },
     {
       "date": "2026-08-05",
       "stock_local": 2390.0237,
-      "adr_usd": 412.8923,
+      "adr_usd": 411.6105,
       "fx": 32.3951,
-      "adr_local": 2675.1377,
-      "gap_pct": 11.9293
+      "adr_local": 2666.8327,
+      "gap_pct": 11.5819
     },
     {
       "date": "2026-08-06",
-      "stock_local": 2350.2727,
-      "adr_usd": 417.0811,
+      "stock_local": 2350.2729,
+      "adr_usd": 415.7862,
       "fx": 32.2648,
-      "adr_local": 2691.4078,
-      "gap_pct": 14.5147
+      "adr_local": 2683.052,
+      "gap_pct": 14.1592
     },
     {
       "date": "2026-08-07",
       "stock_local": 2355.2417,
-      "adr_usd": 418.9162,
+      "adr_usd": 417.6156,
       "fx": 32.2068,
-      "adr_local": 2698.3897,
-      "gap_pct": 14.5695
+      "adr_local": 2690.0125,
+      "gap_pct": 14.2139
     },
     {
       "date": "2026-08-10",
-      "stock_local": 2365.1794,
-      "adr_usd": 417.3504,
+      "stock_local": 2365.1792,
+      "adr_usd": 416.0547,
       "fx": 32.2351,
-      "adr_local": 2690.6662,
-      "gap_pct": 13.7616
+      "adr_local": 2682.3129,
+      "gap_pct": 13.4084
     },
     {
       "date": "2026-08-11",
       "stock_local": 2380.0859,
-      "adr_usd": 420.9308,
+      "adr_usd": 419.624,
       "fx": 32.2271,
-      "adr_local": 2713.0755,
-      "gap_pct": 13.9907
+      "adr_local": 2704.6527,
+      "gap_pct": 13.6368
     },
     {
       "date": "2026-08-12",
       "stock_local": 2399.9614,
-      "adr_usd": 428.0018,
+      "adr_usd": 426.673,
       "fx": 32.2091,
-      "adr_local": 2757.1105,
-      "gap_pct": 14.8814
+      "adr_local": 2748.5506,
+      "gap_pct": 14.5248
     },
     {
       "date": "2026-08-13",
       "stock_local": 2419.8369,
-      "adr_usd": 429.3382,
+      "adr_usd": 428.0053,
       "fx": 32.2023,
-      "adr_local": 2765.1356,
-      "gap_pct": 14.2695
+      "adr_local": 2756.551,
+      "gap_pct": 13.9147
     },
     {
       "date": "2026-08-14",
       "stock_local": 2380.0859,
-      "adr_usd": 425.2093,
+      "adr_usd": 423.8892,
       "fx": 32.1241,
-      "adr_local": 2731.8931,
-      "gap_pct": 14.7813
+      "adr_local": 2723.4117,
+      "gap_pct": 14.4249
     },
     {
       "date": "2026-08-17",
-      "stock_local": 2385.0547,
-      "adr_usd": 429.8169,
+      "stock_local": 2385.0549,
+      "adr_usd": 428.4825,
       "fx": 31.9902,
-      "adr_local": 2749.9859,
-      "gap_pct": 15.3007
+      "adr_local": 2741.4483,
+      "gap_pct": 14.9428
     },
     {
       "date": "2026-08-18",
-      "stock_local": 2365.1794,
-      "adr_usd": 412.3039,
+      "stock_local": 2365.1792,
+      "adr_usd": 411.0239,
       "fx": 31.8503,
-      "adr_local": 2626.4007,
-      "gap_pct": 11.0445
+      "adr_local": 2618.2469,
+      "gap_pct": 10.6997
     },
     {
       "date": "2026-08-19",
       "stock_local": 2335.3662,
-      "adr_usd": 410.9874,
+      "adr_usd": 409.7115,
       "fx": 31.8819,
-      "adr_local": 2620.6121,
-      "gap_pct": 12.2142
+      "adr_local": 2612.4762,
+      "gap_pct": 11.8658
     },
     {
       "date": "2026-08-20",
-      "stock_local": 2360.2107,
-      "adr_usd": 414.887,
+      "stock_local": 2360.2104,
+      "adr_usd": 413.5989,
       "fx": 31.8151,
-      "adr_local": 2639.934,
-      "gap_pct": 11.8516
+      "adr_local": 2631.7383,
+      "gap_pct": 11.5044
     },
     {
       "date": "2026-08-21",
-      "stock_local": 2394.9924,
-      "adr_usd": 417.8291,
+      "stock_local": 2394.9927,
+      "adr_usd": 416.5319,
       "fx": 31.8383,
-      "adr_local": 2660.5937,
-      "gap_pct": 11.0899
+      "adr_local": 2652.3337,
+      "gap_pct": 10.745
     },
     {
       "date": "2026-08-24",
-      "stock_local": 2360.2107,
-      "adr_usd": 409.0227,
+      "stock_local": 2360.2104,
+      "adr_usd": 407.7529,
       "fx": 31.822,
-      "adr_local": 2603.1841,
-      "gap_pct": 10.2946
+      "adr_local": 2595.1024,
+      "gap_pct": 9.9522
     },
     {
       "date": "2026-08-25",
-      "stock_local": 2385.0547,
-      "adr_usd": 416.2932,
+      "stock_local": 2385.0549,
+      "adr_usd": 415.0008,
       "fx": 31.812,
-      "adr_local": 2648.624,
-      "gap_pct": 11.0509
+      "adr_local": 2640.4011,
+      "gap_pct": 10.7061
     },
     {
       "date": "2026-08-26",
       "stock_local": 2399.9614,
-      "adr_usd": 416.5724,
+      "adr_usd": 415.2792,
       "fx": 31.8419,
-      "adr_local": 2652.8916,
-      "gap_pct": 10.5389
+      "adr_local": 2644.6556,
+      "gap_pct": 10.1958
     },
     {
       "date": "2026-08-27",
-      "stock_local": 2394.9924,
-      "adr_usd": 426.1567,
+      "stock_local": 2394.9927,
+      "adr_usd": 424.8337,
       "fx": 31.8059,
-      "adr_local": 2710.8598,
-      "gap_pct": 13.1887
+      "adr_local": 2702.4437,
+      "gap_pct": 12.8372
     },
     {
       "date": "2026-08-28",
       "stock_local": 2404.9302,
-      "adr_usd": 416.4029,
+      "adr_usd": 415.1101,
       "fx": 31.6609,
-      "adr_local": 2636.7381,
-      "gap_pct": 9.6389
+      "adr_local": 2628.5521,
+      "gap_pct": 9.2985
     },
     {
       "date": "2026-08-31",
       "stock_local": 2390.0237,
-      "adr_usd": 414.2088,
+      "adr_usd": 412.9229,
       "fx": 31.626,
-      "adr_local": 2619.9535,
-      "gap_pct": 9.6204
+      "adr_local": 2611.8196,
+      "gap_pct": 9.2801
     },
     {
       "date": "2026-09-01",
       "stock_local": 2424.8057,
-      "adr_usd": 412.8923,
+      "adr_usd": 411.6105,
       "fx": 31.688,
-      "adr_local": 2616.7464,
-      "gap_pct": 7.9157
+      "adr_local": 2608.6227,
+      "gap_pct": 7.5807
     },
     {
       "date": "2026-09-02",
       "stock_local": 2370.1482,
-      "adr_usd": 414.3883,
+      "adr_usd": 413.1018,
       "fx": 31.675,
-      "adr_local": 2625.1499,
-      "gap_pct": 10.7589
+      "adr_local": 2616.9999,
+      "gap_pct": 10.415
     },
     {
       "date": "2026-09-03",
       "stock_local": 2375.1172,
-      "adr_usd": 415.8943,
+      "adr_usd": 414.6031,
       "fx": 31.7262,
-      "adr_local": 2638.9491,
-      "gap_pct": 11.1082
+      "adr_local": 2630.7561,
+      "gap_pct": 10.7632
     },
     {
       "date": "2026-09-04",
-      "stock_local": 2394.9924,
-      "adr_usd": 427.7625,
+      "stock_local": 2394.9927,
+      "adr_usd": 426.4344,
       "fx": 31.6954,
-      "adr_local": 2711.6204,
-      "gap_pct": 13.2204
+      "adr_local": 2703.2019,
+      "gap_pct": 12.8689
     },
     {
       "date": "2026-09-07",
-      "stock_local": 2444.6812,
-      "adr_usd": 427.7625,
+      "stock_local": 2444.6814,
+      "adr_usd": 426.4344,
       "fx": 31.621,
-      "adr_local": 2705.2553,
-      "gap_pct": 10.6588
+      "adr_local": 2696.8566,
+      "gap_pct": 10.3153
     },
     {
       "date": "2026-09-08",
       "stock_local": 2454.6189,
-      "adr_usd": 437.8254,
+      "adr_usd": 436.4662,
       "fx": 31.5049,
-      "adr_local": 2758.7293,
-      "gap_pct": 12.3893
+      "adr_local": 2750.1647,
+      "gap_pct": 12.0404
     },
     {
       "date": "2026-09-09",
       "stock_local": 2449.6499,
-      "adr_usd": 434.1952,
+      "adr_usd": 432.8472,
       "fx": 31.4992,
-      "adr_local": 2735.3601,
-      "gap_pct": 11.6633
+      "adr_local": 2726.8682,
+      "gap_pct": 11.3166
     },
     {
       "date": "2026-09-10",
       "stock_local": 2434.7434,
-      "adr_usd": 426.8848,
+      "adr_usd": 425.5595,
       "fx": 31.464,
-      "adr_local": 2686.3007,
-      "gap_pct": 10.332
+      "adr_local": 2677.9607,
+      "gap_pct": 9.9894
     },
     {
       "date": "2026-09-11",
-      "stock_local": 2394.9924,
-      "adr_usd": 432.0808,
+      "stock_local": 2394.9927,
+      "adr_usd": 430.7394,
       "fx": 31.635,
-      "adr_local": 2733.7755,
-      "gap_pct": 14.1455
+      "adr_local": 2725.2883,
+      "gap_pct": 13.7911
     },
     {
       "date": "2026-09-14",
-      "stock_local": 2365.1794,
-      "adr_usd": 416.8916,
+      "stock_local": 2365.1792,
+      "adr_usd": 415.5974,
       "fx": 31.6762,
-      "adr_local": 2641.1084,
-      "gap_pct": 11.6663
+      "adr_local": 2632.909,
+      "gap_pct": 11.3196
     },
     {
       "date": "2026-09-15",
       "stock_local": 2370.1482,
-      "adr_usd": 412.643,
+      "adr_usd": 411.3619,
       "fx": 31.7176,
-      "adr_local": 2617.6091,
-      "gap_pct": 10.4407
+      "adr_local": 2609.4825,
+      "gap_pct": 10.0979
     },
     {
       "date": "2026-09-16",
       "stock_local": 2372.1416,
-      "adr_usd": 417.72,
+      "adr_usd": 416.4232,
       "fx": 31.7734,
-      "adr_local": 2654.4769,
-      "gap_pct": 11.9021
+      "adr_local": 2646.2359,
+      "gap_pct": 11.5547
     },
     {
       "date": "2026-09-17",
       "stock_local": 2416.9929,
-      "adr_usd": 430.26,
+      "adr_usd": 428.9242,
       "fx": 31.8596,
-      "adr_local": 2741.5824,
-      "gap_pct": 13.4295
+      "adr_local": 2733.0709,
+      "gap_pct": 13.0773
     },
     {
       "date": "2026-09-18",
       "stock_local": 2451.8774,
-      "adr_usd": 434.67,
+      "adr_usd": 433.3206,
       "fx": 31.8511,
-      "adr_local": 2768.9437,
-      "gap_pct": 12.9316
+      "adr_local": 2760.3474,
+      "gap_pct": 12.581
     },
     {
       "date": "2026-09-21",
       "stock_local": 2471.8113,
-      "adr_usd": 445.14,
+      "adr_usd": 443.7581,
       "fx": 31.8091,
-      "adr_local": 2831.9006,
-      "gap_pct": 14.5678
+      "adr_local": 2823.1088,
+      "gap_pct": 14.2122
     },
     {
       "date": "2026-09-22",
       "stock_local": 2451.8774,
-      "adr_usd": 452.0,
+      "adr_usd": 450.5967,
       "fx": 31.7384,
-      "adr_local": 2869.1513,
-      "gap_pct": 17.0185
+      "adr_local": 2860.2439,
+      "gap_pct": 16.6553
     },
     {
       "date": "2026-09-23",
       "stock_local": 2491.7454,
-      "adr_usd": 446.57,
+      "adr_usd": 445.1836,
       "fx": 31.6795,
-      "adr_local": 2829.423,
-      "gap_pct": 13.5519
+      "adr_local": 2820.6388,
+      "gap_pct": 13.1993
     },
     {
       "date": "2026-09-24",
       "stock_local": 2466.8279,
-      "adr_usd": 451.15,
+      "adr_usd": 449.7494,
       "fx": 31.7895,
-      "adr_local": 2868.3665,
-      "gap_pct": 16.2775
+      "adr_local": 2859.4614,
+      "gap_pct": 15.9165
     },
     {
       "date": "2026-09-25",
       "stock_local": 2466.8279,
-      "adr_usd": 450.61,
+      "adr_usd": 449.211,
       "fx": 31.8062,
-      "adr_local": 2866.4383,
-      "gap_pct": 16.1994
+      "adr_local": 2857.5392,
+      "gap_pct": 15.8386
     },
     {
       "date": "2026-09-28",
       "stock_local": 2466.8279,
-      "adr_usd": 452.88,
+      "adr_usd": 451.474,
       "fx": 31.7787,
-      "adr_local": 2878.3876,
-      "gap_pct": 16.6838
+      "adr_local": 2869.4513,
+      "gap_pct": 16.3215
     },
     {
       "date": "2026-09-29",
       "stock_local": 2466.8279,
-      "adr_usd": 456.94,
+      "adr_usd": 455.5214,
       "fx": 31.7822,
-      "adr_local": 2904.5117,
-      "gap_pct": 17.7428
+      "adr_local": 2895.4944,
+      "gap_pct": 17.3772
     },
     {
       "date": "2026-09-30",
       "stock_local": 2471.8113,
-      "adr_usd": 456.19,
+      "adr_usd": 454.7737,
       "fx": 31.85,
-      "adr_local": 2905.9304,
-      "gap_pct": 17.5628
+      "adr_local": 2896.9088,
+      "gap_pct": 17.1978
     },
     {
       "date": "2026-10-01",
       "stock_local": 2501.7124,
-      "adr_usd": 459.2,
+      "adr_usd": 457.7744,
       "fx": 31.8679,
-      "adr_local": 2926.7481,
-      "gap_pct": 16.9898
+      "adr_local": 2917.6617,
+      "gap_pct": 16.6266
     },
     {
       "date": "2026-10-02",
       "stock_local": 2491.7454,
-      "adr_usd": 472.78,
+      "adr_usd": 471.3122,
       "fx": 31.8868,
-      "adr_local": 3015.0883,
-      "gap_pct": 21.0031
+      "adr_local": 3005.7278,
+      "gap_pct": 20.6274
     },
     {
       "date": "2026-10-05",
       "stock_local": 2566.4978,
-      "adr_usd": 485.8,
+      "adr_usd": 484.2918,
       "fx": 31.8344,
-      "adr_local": 3093.0302,
-      "gap_pct": 20.5156
+      "adr_local": 3083.4277,
+      "gap_pct": 20.1414
     },
     {
       "date": "2026-10-06",
       "stock_local": 2576.4646,
-      "adr_usd": 482.3,
+      "adr_usd": 480.8026,
       "fx": 31.7514,
-      "adr_local": 3062.74,
-      "gap_pct": 18.8737
+      "adr_local": 3053.2314,
+      "gap_pct": 18.5047
     },
     {
       "date": "2026-10-07",
       "stock_local": 2576.4646,
-      "adr_usd": 472.2,
+      "adr_usd": 470.734,
       "fx": 31.7769,
-      "adr_local": 3001.0105,
-      "gap_pct": 16.4778
+      "adr_local": 2991.6936,
+      "gap_pct": 16.1162
     },
     {
       "date": "2026-10-08",
       "stock_local": 2541.5803,
-      "adr_usd": 457.99,
+      "adr_usd": 456.5681,
       "fx": 31.8483,
-      "adr_local": 2917.2406,
-      "gap_pct": 14.7806
+      "adr_local": 2908.1837,
+      "gap_pct": 14.4242
     },
     {
       "date": "2026-10-09",
       "stock_local": 2541.5803,
-      "adr_usd": 453.31,
+      "adr_usd": 451.9027,
       "fx": 31.9254,
-      "adr_local": 2894.4206,
-      "gap_pct": 13.8827
+      "adr_local": 2885.4347,
+      "gap_pct": 13.5292
     },
     {
       "date": "2026-10-12",
       "stock_local": 2531.6133,
-      "adr_usd": 444.35,
+      "adr_usd": 442.9705,
       "fx": 31.9161,
-      "adr_local": 2836.3838,
-      "gap_pct": 12.0386
+      "adr_local": 2827.578,
+      "gap_pct": 11.6908
     },
     {
       "date": "2026-10-13",
       "stock_local": 2481.7783,
-      "adr_usd": 445.12,
+      "adr_usd": 443.7381,
       "fx": 31.9278,
-      "adr_local": 2842.3404,
-      "gap_pct": 14.5284
+      "adr_local": 2833.5162,
+      "gap_pct": 14.1728
     },
     {
       "date": "2026-10-14",
       "stock_local": 2481.7783,
-      "adr_usd": 430.0,
+      "adr_usd": 428.665,
       "fx": 32.105,
-      "adr_local": 2761.03,
-      "gap_pct": 11.2521
+      "adr_local": 2752.4582,
+      "gap_pct": 10.9067
     },
     {
       "date": "2026-10-15",
       "stock_local": 2431.9434,
-      "adr_usd": 422.25,
+      "adr_usd": 420.9391,
       "fx": 32.1899,
-      "adr_local": 2718.437,
-      "gap_pct": 11.7804
+      "adr_local": 2709.9974,
+      "gap_pct": 11.4334
     },
     {
       "date": "2026-10-16",
       "stock_local": 2412.0095,
-      "adr_usd": 412.61,
+      "adr_usd": 411.329,
       "fx": 32.3269,
-      "adr_local": 2667.6804,
-      "gap_pct": 10.5999
+      "adr_local": 2659.3984,
+      "gap_pct": 10.2565
     },
     {
       "date": "2026-10-19",
       "stock_local": 2412.0095,
-      "adr_usd": 420.22,
+      "adr_usd": 418.9154,
       "fx": 32.387,
-      "adr_local": 2721.9331,
-      "gap_pct": 12.8492
+      "adr_local": 2713.4827,
+      "gap_pct": 12.4988
     },
     {
       "date": "2026-10-20",
       "stock_local": 2397.0591,
-      "adr_usd": 425.08,
+      "adr_usd": 423.7603,
       "fx": 32.4802,
-      "adr_local": 2761.3367,
-      "gap_pct": 15.1969
+      "adr_local": 2752.7639,
+      "gap_pct": 14.8392
     },
     {
       "date": "2026-10-21",
       "stock_local": 2412.0095,
-      "adr_usd": 431.89,
+      "adr_usd": 430.5492,
       "fx": 32.5776,
-      "adr_local": 2813.9879,
-      "gap_pct": 16.6657
+      "adr_local": 2805.2518,
+      "gap_pct": 16.3035
     },
     {
       "date": "2026-10-22",
       "stock_local": 2377.125,
-      "adr_usd": 412.35,
+      "adr_usd": 411.0698,
       "fx": 32.3659,
-      "adr_local": 2669.2157,
-      "gap_pct": 12.2876
+      "adr_local": 2660.9288,
+      "gap_pct": 11.939
     },
     {
       "date": "2026-10-23",
       "stock_local": 2377.125,
-      "adr_usd": 418.51,
+      "adr_usd": 417.2107,
       "fx": 32.597,
-      "adr_local": 2728.4342,
-      "gap_pct": 14.7787
+      "adr_local": 2719.9636,
+      "gap_pct": 14.4224
     },
     {
       "date": "2026-10-26",
       "stock_local": 2377.125,
-      "adr_usd": 424.37,
+      "adr_usd": 423.0525,
       "fx": 32.5708,
-      "adr_local": 2764.4141,
-      "gap_pct": 16.2923
+      "adr_local": 2755.8319,
+      "gap_pct": 15.9313
     },
     {
       "date": "2026-10-27",
       "stock_local": 2392.0754,
-      "adr_usd": 436.87,
+      "adr_usd": 435.5137,
       "fx": 32.5348,
-      "adr_local": 2842.6957,
-      "gap_pct": 18.838
+      "adr_local": 2833.8704,
+      "gap_pct": 18.4691
     },
     {
       "date": "2026-10-28",
       "stock_local": 2416.9929,
-      "adr_usd": 439.51,
+      "adr_usd": 438.1455,
       "fx": 32.4255,
-      "adr_local": 2850.2663,
-      "gap_pct": 17.9261
+      "adr_local": 2841.4173,
+      "gap_pct": 17.56
     },
     {
       "date": "2026-10-29",
       "stock_local": 2407.0261,
-      "adr_usd": 431.81,
+      "adr_usd": 430.4694,
       "fx": 32.3828,
-      "adr_local": 2796.6434,
-      "gap_pct": 16.1867
+      "adr_local": 2787.9611,
+      "gap_pct": 15.826
     },
     {
       "date": "2026-10-30",
       "stock_local": 2362.1746,
-      "adr_usd": 406.13,
+      "adr_usd": 404.8691,
       "fx": 32.5669,
-      "adr_local": 2645.2789,
-      "gap_pct": 11.9849
+      "adr_local": 2637.0664,
+      "gap_pct": 11.6372
     },
     {
       "date": "2026-11-02",
       "stock_local": 2322.3066,
-      "adr_usd": 398.63,
+      "adr_usd": 397.3924,
       "fx": 32.6064,
-      "adr_local": 2599.5778,
-      "gap_pct": 11.9395
+      "adr_local": 2591.5072,
+      "gap_pct": 11.5919
     },
     {
       "date": "2026-11-03",
       "stock_local": 2287.4221,
-      "adr_usd": 404.8,
+      "adr_usd": 403.5433,
       "fx": 32.5851,
-      "adr_local": 2638.0895,
-      "gap_pct": 15.3302
+      "adr_local": 2629.8994,
+      "gap_pct": 14.9722
     },
     {
       "date": "2026-11-04",
       "stock_local": 2252.5378,
-      "adr_usd": 395.75,
+      "adr_usd": 394.5214,
       "fx": 32.733,
-      "adr_local": 2590.8171,
-      "gap_pct": 15.0177
+      "adr_local": 2582.7737,
+      "gap_pct": 14.6606
     },
     {
       "date": "2026-11-05",
       "stock_local": 2232.6038,
-      "adr_usd": 353.1,
+      "adr_usd": 352.0038,
       "fx": 32.8212,
-      "adr_local": 2317.8333,
-      "gap_pct": 3.8175
+      "adr_local": 2310.6374,
+      "gap_pct": 3.4952
     },
     {
       "date": "2026-11-06",
       "stock_local": 2127.9504,
-      "adr_usd": 375.44,
+      "adr_usd": 374.2744,
       "fx": 33.1093,
-      "adr_local": 2486.111,
-      "gap_pct": 16.8312
+      "adr_local": 2478.3927,
+      "gap_pct": 16.4685
     },
     {
       "date": "2026-11-09",
       "stock_local": 2227.6204,
-      "adr_usd": 388.62,
+      "adr_usd": 387.4135,
       "fx": 32.7603,
-      "adr_local": 2546.2615,
-      "gap_pct": 14.3041
+      "adr_local": 2538.3566,
+      "gap_pct": 13.9492
     },
     {
       "date": "2026-11-10",
       "stock_local": 2277.4553,
-      "adr_usd": 396.48,
+      "adr_usd": 395.2491,
       "fx": 32.7886,
-      "adr_local": 2600.005,
-      "gap_pct": 14.1627
+      "adr_local": 2591.9331,
+      "gap_pct": 13.8083
     },
     {
       "date": "2026-11-11",
       "stock_local": 2387.092,
-      "adr_usd": 413.35,
+      "adr_usd": 412.0667,
       "fx": 32.9538,
-      "adr_local": 2724.2907,
-      "gap_pct": 14.1259
+      "adr_local": 2715.833,
+      "gap_pct": 13.7716
     },
     {
       "date": "2026-11-12",
       "stock_local": 2332.2737,
-      "adr_usd": 405.49,
+      "adr_usd": 404.2311,
       "fx": 32.8619,
-      "adr_local": 2665.0343,
-      "gap_pct": 14.2677
+      "adr_local": 2656.7605,
+      "gap_pct": 13.9129
     },
     {
       "date": "2026-11-13",
       "stock_local": 2342.2407,
-      "adr_usd": 398.73,
+      "adr_usd": 397.4921,
       "fx": 32.939,
-      "adr_local": 2626.7535,
-      "gap_pct": 12.147
+      "adr_local": 2618.5986,
+      "gap_pct": 11.7989
     },
     {
       "date": "2026-11-16",
       "stock_local": 2207.6863,
-      "adr_usd": 373.45,
+      "adr_usd": 372.2906,
       "fx": 32.8764,
-      "adr_local": 2455.5384,
-      "gap_pct": 11.2268
+      "adr_local": 2447.9151,
+      "gap_pct": 10.8815
     },
     {
       "date": "2026-11-17",
       "stock_local": 2162.835,
-      "adr_usd": 359.69,
+      "adr_usd": 358.5733,
       "fx": 32.9629,
-      "adr_local": 2371.285,
-      "gap_pct": 9.6378
+      "adr_local": 2363.9233,
+      "gap_pct": 9.2974
     },
     {
       "date": "2026-11-18",
       "stock_local": 2167.8184,
-      "adr_usd": 362.62,
+      "adr_usd": 361.4942,
       "fx": 32.9108,
-      "adr_local": 2386.8229,
-      "gap_pct": 10.1025
+      "adr_local": 2379.4127,
+      "gap_pct": 9.7607
     },
     {
       "date": "2026-11-19",
       "stock_local": 2093.0662,
-      "adr_usd": 352.09,
+      "adr_usd": 350.9969,
       "fx": 32.9299,
-      "adr_local": 2318.8578,
-      "gap_pct": 10.7876
+      "adr_local": 2311.6588,
+      "gap_pct": 10.4437
     },
     {
       "date": "2026-11-20",
       "stock_local": 1993.3962,
-      "adr_usd": 318.71,
+      "adr_usd": 317.7205,
       "fx": 33.0263,
-      "adr_local": 2105.1623,
-      "gap_pct": 5.6068
+      "adr_local": 2098.6265,
+      "gap_pct": 5.2789
     },
     {
       "date": "2026-11-23",
       "stock_local": 2023.2972,
-      "adr_usd": 363.6,
+      "adr_usd": 362.4712,
       "fx": 32.9546,
-      "adr_local": 2396.4586,
-      "gap_pct": 18.4432
+      "adr_local": 2389.0187,
+      "gap_pct": 18.0755
     },
     {
       "date": "2026-11-24",
       "stock_local": 2222.637,
-      "adr_usd": 349.2,
+      "adr_usd": 348.1159,
       "fx": 32.8485,
-      "adr_local": 2294.1393,
-      "gap_pct": 3.217
+      "adr_local": 2287.017,
+      "gap_pct": 2.8966
     },
     {
       "date": "2026-11-25",
       "stock_local": 2142.9011,
-      "adr_usd": 342.34,
+      "adr_usd": 341.2772,
       "fx": 32.921,
-      "adr_local": 2254.0351,
-      "gap_pct": 5.1861
+      "adr_local": 2247.0374,
+      "gap_pct": 4.8596
     },
     {
       "date": "2026-11-26",
       "stock_local": 2137.9175,
-      "adr_usd": 342.34,
+      "adr_usd": 341.2772,
       "fx": 33.189,
-      "adr_local": 2272.3844,
-      "gap_pct": 6.2896
+      "adr_local": 2265.3297,
+      "gap_pct": 5.9596
     },
     {
       "date": "2026-11-27",
       "stock_local": 2172.802,
-      "adr_usd": 353.34,
+      "adr_usd": 352.243,
       "fx": 32.9179,
-      "adr_local": 2326.2421,
-      "gap_pct": 7.0619
+      "adr_local": 2319.0203,
+      "gap_pct": 6.7295
     },
     {
       "date": "2026-11-30",
       "stock_local": 2272.4717,
-      "adr_usd": 365.37,
+      "adr_usd": 364.2357,
       "fx": 32.9871,
-      "adr_local": 2410.4992,
-      "gap_pct": 6.0739
+      "adr_local": 2403.0157,
+      "gap_pct": 5.7446
     },
     {
       "date": "2026-12-01",
       "stock_local": 2272.4717,
-      "adr_usd": 378.32,
+      "adr_usd": 377.1455,
       "fx": 32.8729,
-      "adr_local": 2487.295,
-      "gap_pct": 9.4533
+      "adr_local": 2479.573,
+      "gap_pct": 9.1135
     },
     {
       "date": "2026-12-02",
       "stock_local": 2302.3728,
-      "adr_usd": 370.61,
+      "adr_usd": 369.4594,
       "fx": 32.901,
-      "adr_local": 2438.6879,
-      "gap_pct": 5.9206
+      "adr_local": 2431.1169,
+      "gap_pct": 5.5918
     },
     {
       "date": "2026-12-03",
       "stock_local": 2307.3562,
-      "adr_usd": 376.05,
+      "adr_usd": 374.8825,
       "fx": 32.9627,
-      "adr_local": 2479.1246,
-      "gap_pct": 7.4444
+      "adr_local": 2471.4279,
+      "gap_pct": 7.1108
     },
     {
       "date": "2026-12-04",
       "stock_local": 2252.5378,
-      "adr_usd": 358.41,
+      "adr_usd": 357.2973,
       "fx": 32.918,
-      "adr_local": 2359.628,
-      "gap_pct": 4.7542
+      "adr_local": 2352.3025,
+      "gap_pct": 4.429
     },
     {
       "date": "2026-12-07",
       "stock_local": 2132.9341,
-      "adr_usd": 340.8,
+      "adr_usd": 339.7419,
       "fx": 33.0398,
-      "adr_local": 2251.9926,
-      "gap_pct": 5.5819
+      "adr_local": 2245.0011,
+      "gap_pct": 5.2541
     },
     {
       "date": "2026-12-08",
       "stock_local": 2122.967,
-      "adr_usd": 337.64,
+      "adr_usd": 336.5918,
       "fx": 32.9648,
-      "adr_local": 2226.0472,
-      "gap_pct": 4.8555
+      "adr_local": 2219.1364,
+      "gap_pct": 4.5299
     },
     {
       "date": "2026-12-09",
       "stock_local": 2113.0,
-      "adr_usd": 341.43,
+      "adr_usd": 340.37,
       "fx": 32.9607,
-      "adr_local": 2250.7544,
-      "gap_pct": 6.5194
+      "adr_local": 2243.7667,
+      "gap_pct": 6.1887
     },
     {
       "date": "2026-12-10",
       "stock_local": 2110.0,
-      "adr_usd": 341.43,
-      "fx": 33.037,
-      "adr_local": 2255.9644,
-      "gap_pct": 6.9177
+      "adr_usd": 324.26,
+      "fx": 32.999,
+      "adr_local": 2140.0512,
+      "gap_pct": 1.4242
+    },
+    {
+      "date": "2026-12-11",
+      "stock_local": 2010.0,
+      "adr_usd": 324.26,
+      "fx": 33.044,
+      "adr_local": 2142.9695,
+      "gap_pct": 6.6154
     }
   ]
 }

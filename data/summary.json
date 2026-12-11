@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T19:42:31+09:00",
-  "as_of_date": "2026-12-10",
+  "updated_at": "2026-12-11T20:44:42+09:00",
+  "as_of_date": "2026-12-11",
   "zones": {
     "premium_hi": 3.0,
     "premium": 1.0,
@@ -20,22 +20,22 @@
       "ccy_decimals": 0,
       "market": "KOSPI",
       "note": "1 ADS = 보통주 1/10주 (SEC Form 424B4)",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-11",
       "current": {
-        "stock_local": 1268000.0,
-        "adr_usd": 133.79,
-        "fx": 1320.97,
-        "adr_local": 1767325.6351,
-        "adr_fair_usd": 95.9901,
-        "gap_pct": 39.379,
+        "stock_local": 1165000.0,
+        "adr_usd": 124.62,
+        "fx": 1323.9399,
+        "adr_local": 1649893.9913,
+        "adr_fair_usd": 87.9949,
+        "gap_pct": 41.6218,
         "zone": "premium_hi"
       },
       "stats": {
         "window": 60,
-        "mean": 44.106,
-        "std": 6.888,
-        "zscore": -0.69,
-        "percentile": 26.7,
+        "mean": 43.934,
+        "std": 7.117,
+        "zscore": -0.32,
+        "percentile": 36.7,
         "min": 26.613,
         "max": 64.318
       }
@@ -52,24 +52,24 @@
       "ccy_decimals": 1,
       "market": "TWSE",
       "note": "1 ADR = 보통주 5주",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-11",
       "current": {
-        "stock_local": 2110.0,
-        "adr_usd": 341.43,
-        "fx": 33.037,
-        "adr_local": 2255.9644,
-        "adr_fair_usd": 319.3389,
-        "gap_pct": 6.9177,
+        "stock_local": 2010.0,
+        "adr_usd": 324.26,
+        "fx": 33.044,
+        "adr_local": 2142.9695,
+        "adr_fair_usd": 304.1399,
+        "gap_pct": 6.6154,
         "zone": "premium_hi"
       },
       "stats": {
         "window": 60,
-        "mean": 12.588,
-        "std": 4.591,
-        "zscore": -1.24,
-        "percentile": 20.0,
-        "min": 3.217,
-        "max": 21.003
+        "mean": 12.053,
+        "std": 4.781,
+        "zscore": -1.14,
+        "percentile": 21.7,
+        "min": 1.424,
+        "max": 20.627
       }
     }
   ]
