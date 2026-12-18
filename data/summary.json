@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T11:44:11+09:00",
-  "as_of_date": "2026-12-17",
+  "updated_at": "2026-12-18T10:41:48+09:00",
+  "as_of_date": "2026-12-18",
   "zones": {
     "premium_hi": 3.0,
     "premium": 1.0,
@@ -20,22 +20,22 @@
       "ccy_decimals": 0,
       "market": "KOSPI",
       "note": "1 ADS = 보통주 1/10주 (SEC Form 424B4)",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "current": {
-        "stock_local": 1225000.0,
+        "stock_local": 1244000.0,
         "adr_usd": 128.35,
-        "fx": 1347.38,
-        "adr_local": 1729362.3185,
-        "adr_fair_usd": 90.9172,
-        "gap_pct": 41.1724,
+        "fx": 1341.58,
+        "adr_local": 1721917.9555,
+        "adr_fair_usd": 92.7265,
+        "gap_pct": 38.4178,
         "zone": "premium_hi"
       },
       "stats": {
         "window": 60,
-        "mean": 43.846,
-        "std": 7.204,
-        "zscore": -0.37,
-        "percentile": 35.0,
+        "mean": 43.775,
+        "std": 7.234,
+        "zscore": -0.74,
+        "percentile": 25.0,
         "min": 26.613,
         "max": 64.318
       }
@@ -52,22 +52,22 @@
       "ccy_decimals": 1,
       "market": "TWSE",
       "note": "1 ADR = 보통주 5주",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "current": {
-        "stock_local": 2085.0,
+        "stock_local": 2140.0,
         "adr_usd": 333.4,
-        "fx": 33.061,
-        "adr_local": 2204.5075,
-        "adr_fair_usd": 315.3262,
-        "gap_pct": 5.7318,
+        "fx": 33.073,
+        "adr_local": 2205.3077,
+        "adr_fair_usd": 323.5267,
+        "gap_pct": 3.0518,
         "zone": "premium_hi"
       },
       "stats": {
         "window": 60,
-        "mean": 11.492,
-        "std": 4.919,
-        "zscore": -1.17,
-        "percentile": 20.0,
+        "mean": 11.275,
+        "std": 5.007,
+        "zscore": -1.64,
+        "percentile": 5.0,
         "min": 1.424,
         "max": 20.627
       }
