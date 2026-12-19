@@ -10,8 +10,8 @@
   "ccy_decimals": 0,
   "market": "KOSPI",
   "note": "1 ADS = 보통주 1/10주 (SEC Form 424B4)",
-  "updated_at": "2026-12-18T10:41:48+09:00",
-  "as_of_date": "2026-12-18",
+  "updated_at": "2026-12-19T10:34:52+09:00",
+  "as_of_date": "2026-12-19",
   "zones": {
     "premium_hi": 3.0,
     "premium": 1.0,
@@ -19,20 +19,20 @@
     "discount_hi": -3.0
   },
   "current": {
-    "stock_local": 1244000.0,
-    "adr_usd": 128.35,
-    "fx": 1341.58,
-    "adr_local": 1721917.9555,
-    "adr_fair_usd": 92.7265,
-    "gap_pct": 38.4178,
+    "stock_local": 1225000.0,
+    "adr_usd": 136.82,
+    "fx": 1344.02,
+    "adr_local": 1838888.2892,
+    "adr_fair_usd": 91.1445,
+    "gap_pct": 50.1133,
     "zone": "premium_hi"
   },
   "stats": {
     "window": 60,
-    "mean": 43.775,
-    "std": 7.234,
-    "zscore": -0.74,
-    "percentile": 25.0,
+    "mean": 44.25,
+    "std": 7.326,
+    "zscore": 0.8,
+    "percentile": 83.3,
     "min": 26.613,
     "max": 64.318
   },
@@ -952,18 +952,26 @@
     {
       "date": "2026-12-17",
       "stock_local": 1224000.0,
-      "adr_usd": 128.35,
+      "adr_usd": 136.82,
       "fx": 1353.2,
-      "adr_local": 1736832.2199,
-      "gap_pct": 41.8981
+      "adr_local": 1851448.2723,
+      "gap_pct": 51.2621
     },
     {
       "date": "2026-12-18",
-      "stock_local": 1244000.0,
-      "adr_usd": 128.35,
-      "fx": 1341.58,
-      "adr_local": 1721917.9555,
-      "gap_pct": 38.4178
+      "stock_local": 1225000.0,
+      "adr_usd": 136.82,
+      "fx": 1338.8,
+      "adr_local": 1831746.3249,
+      "gap_pct": 49.5303
+    },
+    {
+      "date": "2026-12-19",
+      "stock_local": 1225000.0,
+      "adr_usd": 136.82,
+      "fx": 1344.02,
+      "adr_local": 1838888.2892,
+      "gap_pct": 50.1133
     }
   ]
 }
